@@ -1,0 +1,48 @@
+# @package _global_
+defaults:
+  - /algo_base@algo: motrix.appo
+  - _self_
+
+task:
+  env: wuji-hand2-pen-spin
+  rllib: motrix
+  algo: appo
+  train_backend: torch
+num_envs: 4096
+play_num_envs: 1
+seed: 1
+render: false
+logging:
+  backend: tensorboard
+  interval: 10
+checkpoint:
+  interval: 500
+algo:
+  rollout_steps: 40
+  max_iterations: 2000
+  queue_chunks: 2
+  device: cuda:0
+  collector_device: cuda:0
+  transition_transport: host
+  weight_transport: host
+  actor:
+    hidden_dims: [1024, 512, 256]
+    activation: elu
+    normalize_observations: true
+    init_noise_std: 0.5
+  critic:
+    hidden_dims: [1024, 1024, 512, 256]
+    activation: elu
+    normalize_observations: true
+  algorithm:
+    learning_rate: 0.0001
+    num_learning_epochs: 4
+    num_mini_batches: 32
+    gamma: 0.99
+    clip_param: 0.2
+    value_loss_coef: 0.5
+    entropy_coef: 0.001
+    use_clipped_value_loss: false
+    schedule: fixed
+    execution: compile
+    fused_optimizer: true

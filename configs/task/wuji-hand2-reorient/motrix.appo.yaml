@@ -1,0 +1,55 @@
+# @package _global_
+defaults:
+  - /algo_base@algo: motrix.appo
+  - _self_
+
+task:
+  env: wuji-hand2-reorient
+  rllib: motrix
+  algo: appo
+  train_backend: torch
+
+num_envs: 4096
+play_num_envs: 1
+seed: 42
+render: false
+checkpoint:
+  interval: 100
+logging:
+  backend: tensorboard
+  interval: 10
+algo:
+  log_mean_action_metrics: true
+  rollout_steps: 50
+  max_iterations: 3000
+  queue_chunks: 2
+  device: cuda:0
+  collector_device: cuda:0
+  transition_transport: host
+  weight_transport: auto
+  actor:
+    hidden_dims: [512, 256, 128]
+    activation: elu
+    normalize_observations: true
+    init_noise_std: 0.5
+    state_dependent_std: true
+    std_type: scalar
+    std_range: [0.2, 50.0]
+    gru_hidden_dim: 256
+  critic:
+    hidden_dims: [512, 512, 256, 128]
+    activation: elu
+    normalize_observations: true
+  algorithm:
+    learning_rate: 0.00015
+    num_learning_epochs: 4
+    num_mini_batches: 32
+    gamma: 0.996
+    clip_param: 0.2
+    value_loss_coef: 0.5
+    entropy_coef: 0.001
+    use_clipped_value_loss: false
+    schedule: fixed
+    separate_grad_clip: true
+    execution: compile
+    fused_optimizer: true

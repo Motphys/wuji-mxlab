@@ -1,0 +1,74 @@
+<!-- Generated from hand2/mjcf/pen_spin.xml; do not edit. -->
+<motrix model="mjlab scene">
+  <compiler angle="radian" meshdir="../../hand2/meshes/right" />
+  <option timestep="0.005" iterations="10" tolerance="1e-8" />
+  <default>
+    <default class="robot/main">
+      <joint armature="3.90413e-05" />
+      <default class="robot/r_hand_collision_hardware">
+        <geom contype="2" conaffinity="2147483639" />
+      </default>
+      <default class="robot/r_hand_collision_cover">
+        <geom contype="8" conaffinity="2147483637" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <include file="../../hand2/mjcf/hand_meshes.xml" />
+    <material name="groundplane" texuniform="true" texrepeat="4 4" reflectance="0.2" />
+    <material name="pen_white" />
+    <material name="pen_bottom_material" />
+    <material name="pen_top_material" />
+    <material name="reference_pen_material" rgba=".05 .8 1 .28" alpha_mode="blend" metallic="0" roughness=".6" reflectance=".05" />
+  </asset>
+  <worldbody>
+    <light name="sun" pos="0 0 1.5" dir="0 0 -1" type="directional" />
+    <body name="terrain">
+      <geom name="terrain" size="0 0 0.01" type="plane" material="groundplane" />
+    </body>
+    <body name="right_palm_link" mocap="true" pos="-0.028110361960901435 0.00300004 0.4952974018391883" quat="0.5416752204197018 0.45451947767204376 0.45451947767204376 0.5416752204197018">
+      <include file="../../hand2/mjcf/hand_palm.xml" />
+    </body>
+    <body name="cube">
+      <inertial pos="0 0 0" quat="0.5 0.5 0.5 0.5" mass="0.03" diaginertia="0.000194579 0.000194579 1.17044e-06" />
+      <joint name="cube_freejoint" type="free" />
+      <geom name="cube" size="0.00745 0.089" quat="0.707107 0 -0.707107 0" type="cylinder" conaffinity="2" group="2" density="469.05" material="pen_white" />
+      <geom name="A_bottom" size="0.009 0.009 0.018" pos="-0.107 0 0" quat="0.707107 0 0.707107 0" type="box" conaffinity="2" group="2" density="469.05" material="pen_bottom_material" />
+      <geom name="A_top" size="0.009 0.009 0.018" pos="0.107 0 0" quat="0.707107 0 0.707107 0" type="box" conaffinity="2" group="2" density="469.05" material="pen_top_material" />
+      <site name="cube_center" pos="0 0 0" group="4" />
+    </body>
+    <body name="reference_pen" mocap="true">
+      <geom name="reference_cube" size="0.00745 0.089" quat="0.707107 0 -0.707107 0" type="cylinder" conaffinity="0" group="1" density="0" material="reference_pen_material" contype="0" />
+      <geom name="reference_A_bottom" size="0.009 0.009 0.018" pos="-0.107 0 0" quat="0.707107 0 0.707107 0" type="box" conaffinity="0" group="1" density="0" material="reference_pen_material" contype="0" />
+      <geom name="reference_A_top" size="0.009 0.009 0.018" pos="0.107 0 0" quat="0.707107 0 0.707107 0" type="box" conaffinity="0" group="1" density="0" material="reference_pen_material" contype="0" />
+    </body>
+  </worldbody>
+  <contact>
+    <include file="../../hand2/mjcf/hand_exclusions.xml" />
+  </contact>
+  <actuator>
+    <position name="right_finger1_joint1_actuator" joint="right_finger1_joint1" ctrlrange="-1.187 1.291" forcelimited="true" forcerange="-0.8272 0.8272" kp="2.37175" kv="0.0592938" />
+    <position name="right_finger1_joint2_actuator" joint="right_finger1_joint2" ctrlrange="-1.484 0.698" forcelimited="true" forcerange="-0.709 0.709" kp="2.03285" kv="0.0474332" />
+    <position name="right_finger1_joint3_actuator" joint="right_finger1_joint3" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.4432 0.4432" kp="1.27075" kv="0.0211791" />
+    <position name="right_finger1_joint4_actuator" joint="right_finger1_joint4" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.2658 0.2658" kp="0.762103" kv="0.0127017" />
+    <position name="right_finger2_joint1_actuator" joint="right_finger2_joint1" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.8272 0.8272" kp="2.37175" kv="0.0592938" />
+    <position name="right_finger2_joint2_actuator" joint="right_finger2_joint2" ctrlrange="-0.698 0.698" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0223852" />
+    <position name="right_finger2_joint3_actuator" joint="right_finger2_joint3" ctrlrange="-1.047 2.094" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0159895" />
+    <position name="right_finger2_joint4_actuator" joint="right_finger2_joint4" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0159895" />
+    <position name="right_finger3_joint1_actuator" joint="right_finger3_joint1" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.8272 0.8272" kp="2.37175" kv="0.0592938" />
+    <position name="right_finger3_joint2_actuator" joint="right_finger3_joint2" ctrlrange="-0.698 0.698" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0223852" />
+    <position name="right_finger3_joint3_actuator" joint="right_finger3_joint3" ctrlrange="-1.047 2.094" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0159895" />
+    <position name="right_finger3_joint4_actuator" joint="right_finger3_joint4" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0159895" />
+    <position name="right_finger4_joint1_actuator" joint="right_finger4_joint1" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.8272 0.8272" kp="2.37175" kv="0.0592938" />
+    <position name="right_finger4_joint2_actuator" joint="right_finger4_joint2" ctrlrange="-0.698 0.698" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0223852" />
+    <position name="right_finger4_joint3_actuator" joint="right_finger4_joint3" ctrlrange="-1.047 2.094" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0159895" />
+    <position name="right_finger4_joint4_actuator" joint="right_finger4_joint4" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.3346 0.3346" kp="0.959367" kv="0.0159895" />
+    <position name="right_finger5_joint1_actuator" joint="right_finger5_joint1" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.8922 0.8922" kp="2.55812" kv="0.063953" />
+    <position name="right_finger5_joint2_actuator" joint="right_finger5_joint2" ctrlrange="-0.698 0.698" forcelimited="true" forcerange="-0.223 0.223" kp="0.639387" kv="0.014919" />
+    <position name="right_finger5_joint3_actuator" joint="right_finger5_joint3" ctrlrange="-1.047 2.094" forcelimited="true" forcerange="-0.223 0.223" kp="0.639387" kv="0.0106565" />
+    <position name="right_finger5_joint4_actuator" joint="right_finger5_joint4" ctrlrange="-1.047 1.57" forcelimited="true" forcerange="-0.223 0.223" kp="0.639387" kv="0.0106565" />
+  </actuator>
+  <keyframe>
+    <key name="init_state" />
+  </keyframe>
+</motrix>

@@ -1,0 +1,17 @@
+<mujoco>
+  <exclude body1="right_palm_link" body2="right_finger1_link1" />
+  <exclude body1="right_palm_link" body2="right_finger1_link2" />
+  <exclude body1="right_palm_link" body2="right_finger2_link1" />
+  <exclude body1="right_palm_link" body2="right_finger2_link2" />
+  <exclude body1="right_palm_link" body2="right_finger3_link1" />
+  <exclude body1="right_palm_link" body2="right_finger3_link2" />
+  <exclude body1="right_palm_link" body2="right_finger4_link1" />
+  <exclude body1="right_palm_link" body2="right_finger4_link2" />
+  <exclude body1="right_palm_link" body2="right_finger5_link1" />
+  <exclude body1="right_palm_link" body2="right_finger5_link2" />
+  <exclude body1="right_finger1_link4" body2="right_finger1_tip_sensor" />
+  <exclude body1="right_finger2_link4" body2="right_finger2_tip_sensor" />
+  <exclude body1="right_finger3_link4" body2="right_finger3_tip_sensor" />
+  <exclude body1="right_finger4_link4" body2="right_finger4_tip_sensor" />
+  <exclude body1="right_finger5_link4" body2="right_finger5_tip_sensor" />
+</mujoco>
