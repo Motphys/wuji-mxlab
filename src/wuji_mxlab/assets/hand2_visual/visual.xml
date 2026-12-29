@@ -1,0 +1,116 @@
+<mujoco model="apple_hand_visual_only">
+  <asset>
+    <texture type="2d" colorspace="sRGB" name="hand_alb" file="textures/hand_alb.png" />
+    <texture type="2d" colorspace="linear" name="hand_nrm" file="textures/hand_nrm.png" />
+    <texture type="2d" colorspace="linear" name="hand_arm" file="textures/hand_arm.png" />
+    <material name="WujiHand2" rgba="1.0 1.0 1.0 1.0" reflectance="0.5" roughness="1.0" metallic="1.0">
+      <layer texture="hand_alb" role="rgb" />
+      <layer texture="hand_nrm" role="normal" />
+      <layer texture="hand_arm" role="orm" />
+    </material>
+    <mesh name="apple_visual_r_wrist" file="meshes/r_wrist.obj" />
+    <mesh name="apple_visual_r_thumb_proximal" file="meshes/r_thumb_proximal.obj" />
+    <mesh name="apple_visual_r_thumb_proximal_abd" file="meshes/r_thumb_proximal_abd.obj" />
+    <mesh name="apple_visual_r_thumb_middle" file="meshes/r_thumb_middle.obj" />
+    <mesh name="apple_visual_r_thumb_distal" file="meshes/r_thumb_distal.obj" />
+    <mesh name="apple_visual_r_thumb_nail" file="meshes/r_thumb_nail.obj" />
+    <mesh name="apple_visual_r_thumb_pad" file="meshes/r_thumb_pad.obj" />
+    <mesh name="apple_visual_r_index_finger_proximal" file="meshes/r_index_finger_proximal.obj" />
+    <mesh name="apple_visual_r_index_finger_proximal_abd" file="meshes/r_index_finger_proximal_abd.obj" />
+    <mesh name="apple_visual_r_index_finger_middle" file="meshes/r_index_finger_middle.obj" />
+    <mesh name="apple_visual_r_index_finger_distal" file="meshes/r_index_finger_distal.obj" />
+    <mesh name="apple_visual_r_index_finger_nail" file="meshes/r_index_finger_nail.obj" />
+    <mesh name="apple_visual_r_index_finger_pad" file="meshes/r_index_finger_pad.obj" />
+    <mesh name="apple_visual_r_middle_finger_proximal" file="meshes/r_middle_finger_proximal.obj" />
+    <mesh name="apple_visual_r_middle_finger_proximal_abd" file="meshes/r_middle_finger_proximal_abd.obj" />
+    <mesh name="apple_visual_r_middle_finger_middle" file="meshes/r_middle_finger_middle.obj" />
+    <mesh name="apple_visual_r_middle_finger_distal" file="meshes/r_middle_finger_distal.obj" />
+    <mesh name="apple_visual_r_middle_finger_nail" file="meshes/r_middle_finger_nail.obj" />
+    <mesh name="apple_visual_r_middle_finger_pad" file="meshes/r_middle_finger_pad.obj" />
+    <mesh name="apple_visual_r_ring_finger_proximal" file="meshes/r_ring_finger_proximal.obj" />
+    <mesh name="apple_visual_r_ring_finger_proximal_abd" file="meshes/r_ring_finger_proximal_abd.obj" />
+    <mesh name="apple_visual_r_ring_finger_middle" file="meshes/r_ring_finger_middle.obj" />
+    <mesh name="apple_visual_r_ring_finger_distal" file="meshes/r_ring_finger_distal.obj" />
+    <mesh name="apple_visual_r_ring_finger_nail" file="meshes/r_ring_finger_nail.obj" />
+    <mesh name="apple_visual_r_ring_finger_pad" file="meshes/r_ring_finger_pad.obj" />
+    <mesh name="apple_visual_r_pinky_proximal" file="meshes/r_pinky_proximal.obj" />
+    <mesh name="apple_visual_r_pinky_proximal_abd" file="meshes/r_pinky_proximal_abd.obj" />
+    <mesh name="apple_visual_r_pinky_middle" file="meshes/r_pinky_middle.obj" />
+    <mesh name="apple_visual_r_pinky_distal" file="meshes/r_pinky_distal.obj" />
+    <mesh name="apple_visual_r_pinky_nail" file="meshes/r_pinky_nail.obj" />
+    <mesh name="apple_visual_r_pinky_pad" file="meshes/r_pinky_pad.obj" />
+  </asset>
+  <body name="right_palm_link">
+    <geom name="apple_visual_r_wrist" type="mesh" mesh="apple_visual_r_wrist" material="WujiHand2" pos="1.42669951478e-08 0.000300170607217 -1.56785886407e-06" quat="0.999868542422 -1.60540346137e-07 -0.0162141224219 -1.04116399617e-05" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger1_link1">
+    <geom name="apple_visual_r_thumb_proximal" type="mesh" mesh="apple_visual_r_thumb_proximal" material="WujiHand2" pos="-1.56861880138e-07 1.93436960684e-07 4.84731169786e-09" quat="0.999999999997 -2.18726281208e-06 1.20263475216e-06 -1.87785956854e-08" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger1_link2">
+    <geom name="apple_visual_r_thumb_proximal_abd" type="mesh" mesh="apple_visual_r_thumb_proximal_abd" material="WujiHand2" pos="-1.22089094473e-07 1.04367531104e-07 -1.71569324511e-07" quat="0.999999999997 -1.57771632871e-06 9.49379053151e-07 -1.51087964128e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger1_link3">
+    <geom name="apple_visual_r_thumb_middle" type="mesh" mesh="apple_visual_r_thumb_middle" material="WujiHand2" pos="4.98653697295e-05 1.00212612865e-07 -2.28917924505e-07" quat="0.998480146817 -0.0551125793814 1.73105860311e-06 -1.80874966975e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger1_link4">
+    <geom name="apple_visual_r_thumb_distal" type="mesh" mesh="apple_visual_r_thumb_distal" material="WujiHand2" pos="-5.02486411724e-05 5.51021729768e-08 -2.2816984617e-07" quat="0.999999999997 -6.47873544178e-07 1.62874402029e-06 -1.90140268526e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_thumb_nail" type="mesh" mesh="apple_visual_r_thumb_nail" material="WujiHand2" pos="-5.02486411724e-05 5.51021729768e-08 -2.2816984617e-07" quat="0.999999999997 -6.47873544178e-07 1.62874402029e-06 -1.90140268526e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_thumb_pad" type="mesh" mesh="apple_visual_r_thumb_pad" material="WujiHand2" pos="-5.02486411724e-05 5.51021729768e-08 -2.2816984617e-07" quat="0.999999999997 -6.47873544178e-07 1.62874402029e-06 -1.90140268526e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger2_link1">
+    <geom name="apple_visual_r_index_finger_proximal" type="mesh" mesh="apple_visual_r_index_finger_proximal" material="WujiHand2" pos="-1.73472347598e-18 4.33680868994e-19 0" quat="1 1.07617883153e-18 3.79200483335e-18 -8.87521605576e-19" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger2_link2">
+    <geom name="apple_visual_r_index_finger_proximal_abd" type="mesh" mesh="apple_visual_r_index_finger_proximal_abd" material="WujiHand2" pos="-5.20417042793e-18 -9.80157591401e-07 4.17232512429e-10" quat="1 1.07617883153e-18 3.79200483335e-18 -8.87521605576e-19" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger2_link3">
+    <geom name="apple_visual_r_index_finger_middle" type="mesh" mesh="apple_visual_r_index_finger_middle" material="WujiHand2" pos="-8.67361737988e-18 -9.801575914e-07 9.59634774422e-10" quat="1 1.07617883153e-18 3.79200483335e-18 -8.87521605576e-19" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger2_link4">
+    <geom name="apple_visual_r_index_finger_distal" type="mesh" mesh="apple_visual_r_index_finger_distal" material="WujiHand2" pos="-1.04083408559e-17 -9.80157591402e-07 7.80820824664e-10" quat="1 1.07617883153e-18 3.79200483335e-18 -8.87521605576e-19" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_index_finger_nail" type="mesh" mesh="apple_visual_r_index_finger_nail" material="WujiHand2" pos="-1.04083408559e-17 -9.80157591402e-07 7.80820824664e-10" quat="1 1.07617883153e-18 3.79200483335e-18 -8.87521605576e-19" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_index_finger_pad" type="mesh" mesh="apple_visual_r_index_finger_pad" material="WujiHand2" pos="-1.04083408559e-17 -9.80157591402e-07 7.80820824664e-10" quat="1 1.07617883153e-18 3.79200483335e-18 -8.87521605576e-19" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger3_link1">
+    <geom name="apple_visual_r_middle_finger_proximal" type="mesh" mesh="apple_visual_r_middle_finger_proximal" material="WujiHand2" pos="-1.80536227142e-07 1.5065504189e-07 -1.04840515228e-07" quat="0.999999999996 1.61800416431e-06 2.50427101363e-07 -2.30104489937e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger3_link2">
+    <geom name="apple_visual_r_middle_finger_proximal_abd" type="mesh" mesh="apple_visual_r_middle_finger_proximal_abd" material="WujiHand2" pos="-1.93325524408e-07 -7.82580394381e-07 -1.08309585384e-07" quat="0.999999999996 1.61800416431e-06 2.50427101363e-07 -2.30104489937e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger3_link3">
+    <geom name="apple_visual_r_middle_finger_middle" type="mesh" mesh="apple_visual_r_middle_finger_middle" material="WujiHand2" pos="-2.12157362182e-07 -6.60906439644e-07 -1.07766981561e-07" quat="0.999999999996 1.61800416431e-06 2.50427101363e-07 -2.30104489937e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger3_link4">
+    <geom name="apple_visual_r_middle_finger_distal" type="mesh" mesh="apple_visual_r_middle_finger_distal" material="WujiHand2" pos="-2.2693234159e-07 -5.65444159376e-07 -1.07945637345e-07" quat="0.999999999996 1.61800416431e-06 2.50427101363e-07 -2.30104489937e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_middle_finger_nail" type="mesh" mesh="apple_visual_r_middle_finger_nail" material="WujiHand2" pos="-2.2693234159e-07 -5.65444159376e-07 -1.07945637345e-07" quat="0.999999999996 1.61800416431e-06 2.50427101363e-07 -2.30104489937e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_middle_finger_pad" type="mesh" mesh="apple_visual_r_middle_finger_pad" material="WujiHand2" pos="-2.2693234159e-07 -5.65444159376e-07 -1.07945637345e-07" quat="0.999999999996 1.61800416431e-06 2.50427101363e-07 -2.30104489937e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger4_link1">
+    <geom name="apple_visual_r_ring_finger_proximal" type="mesh" mesh="apple_visual_r_ring_finger_proximal" material="WujiHand2" pos="-2.32340316157e-07 2.48269396802e-07 -3.61817873815e-07" quat="0.999999999996 -5.8557711738e-08 -1.45032249092e-06 -2.47632953904e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger4_link2">
+    <geom name="apple_visual_r_ring_finger_proximal_abd" type="mesh" mesh="apple_visual_r_ring_finger_proximal_abd" material="WujiHand2" pos="-1.96229014822e-07 -7.33586457609e-07 -3.61259935536e-07" quat="0.999999999996 -5.8557711738e-08 -1.45032249092e-06 -2.47632953904e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger4_link3">
+    <geom name="apple_visual_r_ring_finger_middle" type="mesh" mesh="apple_visual_r_ring_finger_middle" material="WujiHand2" pos="-8.71647759769e-08 -7.37990267546e-07 -3.60717374845e-07" quat="0.999999999996 -5.8557711738e-08 -1.45032249092e-06 -2.47632953904e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger4_link4">
+    <geom name="apple_visual_r_ring_finger_distal" type="mesh" mesh="apple_visual_r_ring_finger_distal" material="WujiHand2" pos="-1.59575705254e-09 -7.41445384458e-07 -3.6089606445e-07" quat="0.999999999996 -5.8557711738e-08 -1.45032249092e-06 -2.47632953904e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_ring_finger_nail" type="mesh" mesh="apple_visual_r_ring_finger_nail" material="WujiHand2" pos="-1.59575705254e-09 -7.41445384458e-07 -3.6089606445e-07" quat="0.999999999996 -5.8557711738e-08 -1.45032249092e-06 -2.47632953904e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_ring_finger_pad" type="mesh" mesh="apple_visual_r_ring_finger_pad" material="WujiHand2" pos="-1.59575705254e-09 -7.41445384458e-07 -3.6089606445e-07" quat="0.999999999996 -5.8557711738e-08 -1.45032249092e-06 -2.47632953904e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger5_link1">
+    <geom name="apple_visual_r_pinky_proximal" type="mesh" mesh="apple_visual_r_pinky_proximal" material="WujiHand2" pos="-8.13441643766e-08 3.11323861721e-07 -2.54411859885e-07" quat="0.999999999462 -3.27227084805e-05 4.96220883232e-07 -2.28817396503e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger5_link2">
+    <geom name="apple_visual_r_pinky_proximal_abd" type="mesh" mesh="apple_visual_r_pinky_proximal_abd" material="WujiHand2" pos="-1.01232805021e-07 -1.61778963034e-06 -1.75364917879e-07" quat="0.999999999339 -3.27226994754e-05 4.9681435967e-07 1.58483600039e-05" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger5_link3">
+    <geom name="apple_visual_r_pinky_middle" type="mesh" mesh="apple_visual_r_pinky_middle" material="WujiHand2" pos="9.98654499245e-05 -3.81358581451e-06 -1.74194358479e-07" quat="0.999999999462 -3.27227084805e-05 4.96220883232e-07 -2.28817396504e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+  <body name="right_finger5_link4">
+    <geom name="apple_visual_r_pinky_distal" type="mesh" mesh="apple_visual_r_pinky_distal" material="WujiHand2" pos="9.9838153658e-05 -5.61333470777e-06 -1.73986440671e-07" quat="0.999999999462 -3.27227084805e-05 4.96220883232e-07 -2.28817396504e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_pinky_nail" type="mesh" mesh="apple_visual_r_pinky_nail" material="WujiHand2" pos="9.9838153658e-05 -5.61333470777e-06 -1.73986440671e-07" quat="0.999999999462 -3.27227084805e-05 4.96220883232e-07 -2.28817396504e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+    <geom name="apple_visual_r_pinky_pad" type="mesh" mesh="apple_visual_r_pinky_pad" material="WujiHand2" pos="9.9838153658e-05 -5.61333470777e-06 -1.73986440671e-07" quat="0.999999999462 -3.27227084805e-05 4.96220883232e-07 -2.28817396504e-06" contype="0" conaffinity="0" density="0" mass="0" group="1" />
+  </body>
+</mujoco>

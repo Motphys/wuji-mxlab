@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Wuji MXLab · Wuji Hand 2 Training Results</title>
+    <meta name="description" content="View Wuji Hand 2 cube reorientation and multi-axis pen-spin videos, training curves, and MotrixLab vs. MJLab results." />
+    <link rel="stylesheet" href="showcase/style.css?v=1228labels" />
+    <script defer src="showcase/results.js?v=1228labels"></script>
+    <script defer src="showcase/app.js?v=1228labels"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#pen" aria-label="Motphys Wuji Hand 2 Training Results">
+          <span>Wuji Hand 2</span>
+        </a>
+        <nav aria-label="Tasks">
+          <button data-task="pen">Multi-axis Pen Spin</button
+          ><button data-task="cube">Cube Reorientation</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div class="movie">
+          <div class="stage">
+            <video
+              id="video"
+              controls
+              playsinline
+              loop
+              muted
+              preload="metadata"
+              aria-label="Policy playback"
+            ></video
+            ><button id="play" aria-label="Play policy">
+              <svg
+                width="30"
+                height="30"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path d="M7 3 21 12 7 21Z" />
+              </svg>
+            </button>
+          </div>
+          <div class="caption">
+            <span id="movieLabel"></span
+            ><a id="movieLink" download>Download video ↗</a>
+          </div>
+        </div>
+        <div class="story">
+          <div class="context"><b>MotrixLab</b><span id="run"></span></div>
+          <h1 id="title"></h1>
+          <p id="intro"></p>
+          <div class="figures" id="figures"></div>
+          <a class="jump" href="#performance" id="jump"
+            >Compare training runs <span>↓</span></a
+          >
+        </div>
+      </section>
+      <section class="efficiency" id="performance" aria-label="Training cost comparison">
+        <div class="heading">
+          <h2>Training Efficiency</h2>
+          <div class="legend"></div>
+        </div>
+        <div class="hardware" aria-label="Shared training hardware">
+          <span><strong>CPU</strong> AMD EPYC 9J14 · 96 cores / 192 threads</span>
+          <span><strong>GPU</strong> NVIDIA GeForce RTX 4090 · single 48 GiB</span>
+        </div>
+        <div id="bars"></div>
+        <details>
+          <summary id="measureLabel">Measurement notes</summary>
+          <p id="measureNote"></p>
+        </details>
+      </section>
+      <section class="block" id="compare">
+        <div class="heading">
+          <h2 id="evalTitle"></h2>
+          <div
+            id="filters"
+            class="switch"
+            role="group"
+            aria-label="Evaluation conditions"
+          ></div>
+        </div>
+        <div class="legend"></div>
+        <div class="compareGrid">
+          <div>
+            <div class="chart" id="distribution"></div>
+            <p class="small" id="distNote"></p>
+          </div>
+          <div>
+            <table id="benchmark"></table>
+            <p class="takeaway" id="takeaway"></p>
+          </div>
+        </div>
+        <details>
+          <summary>Evaluation protocol</summary>
+          <p id="protocol"></p>
+        </details>
+      </section>
+      <section class="block" id="training">
+        <div class="heading">
+          <h2>Training Curves</h2>
+          <div
+            id="metrics"
+            class="switch"
+            role="group"
+            aria-label="Curve metrics"
+          ></div>
+        </div>
+        <div class="legend"></div>
+        <div class="trainingGrid">
+          <div>
+            <h3 id="wallHeading">By wall-clock time (minutes)</h3>
+            <div class="chart" id="wallLearning"></div>
+          </div>
+          <div>
+            <h3 id="iterHeading">By training iteration</h3>
+            <div class="chart" id="learning"></div>
+          </div>
+        </div>
+        <p class="small" id="trainingNote"></p>
+      </section>
+      <section class="block budget">
+        <div>
+          <h2>Training Budget</h2>
+          <p id="budgetNote"></p>
+          <p class="small" id="sources"></p>
+        </div>
+        <h3 class="configHeading">Task and Training Configuration</h3>
+        <p class="small configLegend">Orange values differ from MotrixLab; “—” means no matching configuration.</p>
+        <table id="configCompare"></table>
+        <h3 class="configHeading">Experiment Summary</h3>
+        <table id="settings"></table>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>Wuji Hand 2　/　Dexterous Manipulation Lab</span>
+      </div>
+    </footer>
+  </body>
+</html>

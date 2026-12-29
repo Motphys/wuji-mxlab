@@ -1,0 +1,1142 @@
+{
+  "schema_version": 1,
+  "model": "Hand2_2 right",
+  "scene": "hand2/mjcf/reorient.xml",
+  "joint_names": [
+    "right_finger1_joint1",
+    "right_finger1_joint2",
+    "right_finger1_joint3",
+    "right_finger1_joint4",
+    "right_finger2_joint1",
+    "right_finger2_joint2",
+    "right_finger2_joint3",
+    "right_finger2_joint4",
+    "right_finger3_joint1",
+    "right_finger3_joint2",
+    "right_finger3_joint3",
+    "right_finger3_joint4",
+    "right_finger4_joint1",
+    "right_finger4_joint2",
+    "right_finger4_joint3",
+    "right_finger4_joint4",
+    "right_finger5_joint1",
+    "right_finger5_joint2",
+    "right_finger5_joint3",
+    "right_finger5_joint4"
+  ],
+  "actuator_names": [
+    "right_finger1_joint1_actuator",
+    "right_finger1_joint2_actuator",
+    "right_finger1_joint3_actuator",
+    "right_finger1_joint4_actuator",
+    "right_finger2_joint1_actuator",
+    "right_finger2_joint2_actuator",
+    "right_finger2_joint3_actuator",
+    "right_finger2_joint4_actuator",
+    "right_finger3_joint1_actuator",
+    "right_finger3_joint2_actuator",
+    "right_finger3_joint3_actuator",
+    "right_finger3_joint4_actuator",
+    "right_finger4_joint1_actuator",
+    "right_finger4_joint2_actuator",
+    "right_finger4_joint3_actuator",
+    "right_finger4_joint4_actuator",
+    "right_finger5_joint1_actuator",
+    "right_finger5_joint2_actuator",
+    "right_finger5_joint3_actuator",
+    "right_finger5_joint4_actuator"
+  ],
+  "default_joint_pos": [
+    0.8,
+    -0.3,
+    0.5,
+    0.4,
+    0.45,
+    -0.15,
+    0.8,
+    0.5,
+    0.45,
+    0.0,
+    0.9,
+    0.3,
+    0.6,
+    0.15,
+    1.1,
+    0.2,
+    1.2,
+    0.2,
+    0.8,
+    0.4
+  ],
+  "joint_limits": [
+    [
+      -1.187,
+      1.291
+    ],
+    [
+      -1.484,
+      0.698
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -0.698,
+      0.698
+    ],
+    [
+      -1.047,
+      2.094
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -0.698,
+      0.698
+    ],
+    [
+      -1.047,
+      2.094
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -0.698,
+      0.698
+    ],
+    [
+      -1.047,
+      2.094
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -1.047,
+      1.57
+    ],
+    [
+      -0.698,
+      0.698
+    ],
+    [
+      -1.047,
+      2.094
+    ],
+    [
+      -1.047,
+      1.57
+    ]
+  ],
+  "soft_joint_pos_limit_factor": 0.9,
+  "body_names": [
+    "right_mount",
+    "right_palm_link",
+    "right_finger1_link1",
+    "right_finger1_link2",
+    "right_finger1_link3",
+    "right_finger1_link4",
+    "right_finger1_tip_sensor",
+    "right_finger1_link3_cover",
+    "right_finger1_link1_cover",
+    "right_finger2_link1",
+    "right_finger2_link2",
+    "right_finger2_link3",
+    "right_finger2_link4",
+    "right_finger2_tip_sensor",
+    "right_finger2_link3_cover",
+    "right_finger2_link2_cover",
+    "right_finger2_link1_cover",
+    "right_finger3_link1",
+    "right_finger3_link2",
+    "right_finger3_link3",
+    "right_finger3_link4",
+    "right_finger3_tip_sensor",
+    "right_finger3_link3_cover",
+    "right_finger3_link2_cover",
+    "right_finger3_link1_cover",
+    "right_finger4_link1",
+    "right_finger4_link2",
+    "right_finger4_link3",
+    "right_finger4_link4",
+    "right_finger4_tip_sensor",
+    "right_finger4_link3_cover",
+    "right_finger4_link2_cover",
+    "right_finger4_link1_cover",
+    "right_finger5_link1",
+    "right_finger5_link2",
+    "right_finger5_link3",
+    "right_finger5_link4",
+    "right_finger5_tip_sensor",
+    "right_finger5_link3_cover",
+    "right_finger5_link2_cover",
+    "right_finger5_link1_cover",
+    "right_palm_adductor_pollicis_cover",
+    "right_palm_thenar_cover",
+    "right_palm_midpalm_cover",
+    "right_palm_hypothenar_cover",
+    "right_palm_index_cover",
+    "right_palm_middle_cover",
+    "right_palm_ring_cover",
+    "right_wrist_tag_frame"
+  ],
+  "tip_names": [
+    "right_finger1_tip",
+    "right_finger2_tip",
+    "right_finger3_tip",
+    "right_finger4_tip",
+    "right_finger5_tip"
+  ],
+  "tip_body_names": [
+    "right_finger1_tip_sensor",
+    "right_finger2_tip_sensor",
+    "right_finger3_tip_sensor",
+    "right_finger4_tip_sensor",
+    "right_finger5_tip_sensor"
+  ],
+  "palm_body_name": "right_palm_link",
+  "cube_body_name": "cube",
+  "cube_joint_name": "cube_freejoint",
+  "root_pos": [
+    -1.6191488000014131e-06,
+    -4.1189801952817157e-07,
+    0.5002502070224586
+  ],
+  "root_quat": [
+    0.500004084572931,
+    0.49999591539370125,
+    0.500004084572931,
+    0.49999591539370125
+  ],
+  "cube_initial_pos": [
+    -0.108,
+    0.0072,
+    0.5616
+  ],
+  "cube_initial_quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "tag_parent": "right_mount",
+  "tag_local_pos": [
+    0.0,
+    0.037408,
+    0.034737
+  ],
+  "tag_local_quat": [
+    0.5,
+    -0.5,
+    -0.5,
+    -0.5
+  ],
+  "tag_palm_pos": [
+    -0.0029998407127062956,
+    0.03740804901746577,
+    0.0632352808512
+  ],
+  "reorient_constants": {
+    "REORIENT_HAND2_PALM_NORMAL_AXIS": 1,
+    "REORIENT_HAND2_ROOT_POS": [
+      -1.6191488000014131e-06,
+      -4.1189801952817157e-07,
+      0.5002502070224586
+    ],
+    "REORIENT_HAND2_ROOT_ROT": [
+      0.500004084572931,
+      0.49999591539370125,
+      0.500004084572931,
+      0.49999591539370125
+    ],
+    "REORIENT_HAND2_TAG_POS": [
+      0.0,
+      0.037408,
+      0.034737
+    ],
+    "REORIENT_HAND2_TAG_ROT": [
+      0.5,
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "REORIENT_HAND2_JIG_POS": [
+      0.0,
+      -0.1062088,
+      0.0178309
+    ],
+    "REORIENT_HAND2_JIG_ROT": [
+      0.541668573,
+      -0.454527399,
+      0.454527399,
+      0.541668573
+    ],
+    "HAND2_REORIENT_GEOM_DEFAULTS": {
+      "group": 3,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.02,
+        1.5
+      ],
+      "solimp": [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ],
+      "priority": 1
+    },
+    "HAND2_REORIENT_ACTUATOR_GAINS": {
+      "right_finger1_joint1": [
+        1.354985,
+        0.04769
+      ],
+      "right_finger1_joint2": [
+        2.198821,
+        0.062838
+      ],
+      "right_finger1_joint3": [
+        0.886467,
+        0.027982
+      ],
+      "right_finger1_joint4": [
+        0.654026,
+        0.020457
+      ],
+      "right_finger2_joint1": [
+        1.345207,
+        0.047402
+      ],
+      "right_finger2_joint2": [
+        0.88946,
+        0.027239
+      ],
+      "right_finger2_joint3": [
+        0.779361,
+        0.024489
+      ],
+      "right_finger2_joint4": [
+        0.656424,
+        0.020508
+      ],
+      "right_finger3_joint1": [
+        1.299313,
+        0.045699
+      ],
+      "right_finger3_joint2": [
+        0.942641,
+        0.027846
+      ],
+      "right_finger3_joint3": [
+        0.73725,
+        0.023408
+      ],
+      "right_finger3_joint4": [
+        0.710314,
+        0.022366
+      ],
+      "right_finger4_joint1": [
+        1.276892,
+        0.046209
+      ],
+      "right_finger4_joint2": [
+        1.013334,
+        0.028704
+      ],
+      "right_finger4_joint3": [
+        0.859159,
+        0.027436
+      ],
+      "right_finger4_joint4": [
+        0.648064,
+        0.020448
+      ],
+      "right_finger5_joint1": [
+        1.102915,
+        0.043816
+      ],
+      "right_finger5_joint2": [
+        0.910201,
+        0.026593
+      ],
+      "right_finger5_joint3": [
+        0.861968,
+        0.027476
+      ],
+      "right_finger5_joint4": [
+        0.656704,
+        0.020611
+      ]
+    },
+    "HAND2_REORIENT_ACTUATOR_FORCE_LIMITS": {
+      "right_finger1_joint1": 0.8272,
+      "right_finger1_joint2": 0.709,
+      "right_finger1_joint3": 0.4432,
+      "right_finger1_joint4": 0.2658,
+      "right_finger2_joint1": 0.8272,
+      "right_finger2_joint2": 0.3346,
+      "right_finger2_joint3": 0.3346,
+      "right_finger2_joint4": 0.3346,
+      "right_finger3_joint1": 0.8272,
+      "right_finger3_joint2": 0.3346,
+      "right_finger3_joint3": 0.3346,
+      "right_finger3_joint4": 0.3346,
+      "right_finger4_joint1": 0.8272,
+      "right_finger4_joint2": 0.3346,
+      "right_finger4_joint3": 0.3346,
+      "right_finger4_joint4": 0.3346,
+      "right_finger5_joint1": 0.8922,
+      "right_finger5_joint2": 0.223,
+      "right_finger5_joint3": 0.223,
+      "right_finger5_joint4": 0.223
+    },
+    "HAND2_REORIENT_CAPSULES": {
+      "right_finger1_link1": [
+        [
+          0.0001600994,
+          -0.0025818024,
+          -0.001025414,
+          0.0010229472,
+          0.00022010189,
+          -0.014007877
+        ],
+        0.008326602
+      ],
+      "right_finger1_link2": [
+        [
+          1.549657e-06,
+          -3.15346e-06,
+          -0.03143319,
+          1.556016e-06,
+          -3.148208e-06,
+          -0.004805587
+        ],
+        0.00874906
+      ],
+      "right_finger1_link3": [
+        [
+          -5.1675061e-05,
+          -9.0148385e-07,
+          -0.034401508,
+          -5.1675061e-05,
+          -9.0148385e-07,
+          -0.00053389498
+        ],
+        0.008768497
+      ],
+      "right_finger2_link1": [
+        [
+          2.0003946e-20,
+          -0.0012000001,
+          -0.00087331082,
+          -7.5588199e-19,
+          -0.0012000001,
+          -0.01354449
+        ],
+        0.009388893
+      ],
+      "right_finger2_link2": [
+        [
+          1.43177e-05,
+          1.68479e-07,
+          -0.003500009,
+          -3.205759e-06,
+          1.684791e-07,
+          -0.03710302
+        ],
+        0.007507256
+      ],
+      "right_finger2_link3": [
+        [
+          -1.805026e-18,
+          -1.1052597e-34,
+          -0.029478312,
+          2.1212593e-21,
+          1.2988967e-37,
+          3.4642794e-05
+        ],
+        0.00801817
+      ],
+      "right_finger3_link1": [
+        [
+          2.0003946e-20,
+          -0.0012000001,
+          -0.00087331082,
+          -7.5588199e-19,
+          -0.0012000001,
+          -0.01354449
+        ],
+        0.009388893
+      ],
+      "right_finger3_link2": [
+        [
+          1.43177e-05,
+          1.68479e-07,
+          -0.003500009,
+          -3.205759e-06,
+          1.684791e-07,
+          -0.03710302
+        ],
+        0.007507256
+      ],
+      "right_finger3_link3": [
+        [
+          -1.805026e-18,
+          -1.1052597e-34,
+          -0.029478312,
+          2.1212593e-21,
+          1.2988967e-37,
+          3.4642794e-05
+        ],
+        0.00801817
+      ],
+      "right_finger4_link1": [
+        [
+          2.0003946e-20,
+          -0.0012000001,
+          -0.00087331082,
+          -7.5588199e-19,
+          -0.0012000001,
+          -0.01354449
+        ],
+        0.009388893
+      ],
+      "right_finger4_link2": [
+        [
+          1.43177e-05,
+          1.68479e-07,
+          -0.003500009,
+          -3.205759e-06,
+          1.684791e-07,
+          -0.03710302
+        ],
+        0.007507256
+      ],
+      "right_finger4_link3": [
+        [
+          -1.805026e-18,
+          -1.1052597e-34,
+          -0.029478312,
+          2.1212593e-21,
+          1.2988967e-37,
+          3.4642794e-05
+        ],
+        0.00801817
+      ],
+      "right_finger5_link1": [
+        [
+          2.0003975e-20,
+          -0.0012000005,
+          -0.00087331082,
+          -7.5588196e-19,
+          -0.0012000005,
+          -0.01354449
+        ],
+        0.009407771
+      ],
+      "right_finger5_link2": [
+        [
+          -2.479326e-08,
+          9.787299e-07,
+          -0.03333651,
+          -2.479326e-08,
+          9.787299e-07,
+          -0.003263492
+        ],
+        0.007500022
+      ],
+      "right_finger5_link3": [
+        [
+          -1.6782627e-18,
+          -1.0276395e-34,
+          -0.02740811,
+          -2.177578e-21,
+          -1.333382e-37,
+          -3.5562547e-05
+        ],
+        0.008049908
+      ]
+    },
+    "REORIENT_HAND2_JOINT_POS": {
+      ".*_finger1_joint1": 0.8,
+      ".*_finger1_joint2": -0.3,
+      ".*_finger1_joint3": 0.5,
+      ".*_finger1_joint4": 0.4,
+      ".*_finger2_joint1": 0.45,
+      ".*_finger2_joint2": -0.15,
+      ".*_finger2_joint3": 0.8,
+      ".*_finger2_joint4": 0.5,
+      ".*_finger3_joint1": 0.45,
+      ".*_finger3_joint2": 0.0,
+      ".*_finger3_joint3": 0.9,
+      ".*_finger3_joint4": 0.3,
+      ".*_finger4_joint1": 0.6,
+      ".*_finger4_joint2": 0.15,
+      ".*_finger4_joint3": 1.1,
+      ".*_finger4_joint4": 0.2,
+      ".*_finger5_joint1": 1.2,
+      ".*_finger5_joint2": 0.2,
+      ".*_finger5_joint3": 0.8,
+      ".*_finger5_joint4": 0.4
+    },
+    "REORIENT_HAND2_CUBE_INIT_POS": {
+      "right": [
+        -0.108,
+        0.0072,
+        0.5616
+      ]
+    },
+    "REORIENT_HAND2_CUBE_INIT_ROT": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "REORIENT_HAND2_PALM_POS": [
+      -0.0284999,
+      0.00300004,
+      0.500250158
+    ],
+    "REORIENT_HAND2_PALM_ROT": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "pen_spin_constants": {
+    "RIGHT_FIXED_WRIST_POSE_W": [
+      -0.028110361960901435,
+      0.00300004,
+      0.4952974018391883,
+      0.5416752204197018,
+      0.45451947767204376,
+      0.45451947767204376,
+      0.5416752204197018
+    ],
+    "PEN_SPIN_FINGER_CONTACT_GEOMS": [
+      "^right_finger[1-5]_(link[1-4]|tip_sensor)_col$"
+    ],
+    "HAND2_CONTACT_CONDIM": 4,
+    "HAND2_MUJOCO_IMPRATIO": 2.0,
+    "HAND2_NCONMAX": 192,
+    "HAND2_NJMAX": 4096,
+    "HAND2_PEN_SPIN_CAPSULES": {
+      "right_finger1_link1": [
+        [
+          0.0001600994,
+          -0.0025818024,
+          -0.001025414,
+          0.0010229472,
+          0.00022010189,
+          -0.014007877
+        ],
+        0.008326602
+      ],
+      "right_finger1_link2": [
+        [
+          1.549657e-06,
+          -3.15346e-06,
+          -0.03143319,
+          1.556016e-06,
+          -3.148208e-06,
+          -0.004805587
+        ],
+        0.00874906
+      ],
+      "right_finger1_link3": [
+        [
+          -5.1675061e-05,
+          -9.0148385e-07,
+          -0.034401508,
+          -5.1675061e-05,
+          -9.0148385e-07,
+          -0.00053389498
+        ],
+        0.008768497
+      ],
+      "right_finger2_link1": [
+        [
+          2.0003946e-20,
+          -0.0012000001,
+          -0.00087331082,
+          -7.5588199e-19,
+          -0.0012000001,
+          -0.01354449
+        ],
+        0.009388893
+      ],
+      "right_finger2_link2": [
+        [
+          1.43177e-05,
+          1.68479e-07,
+          -0.003500009,
+          -3.205759e-06,
+          1.684791e-07,
+          -0.03710302
+        ],
+        0.007507256
+      ],
+      "right_finger2_link3": [
+        [
+          -1.805026e-18,
+          -1.1052597e-34,
+          -0.029478312,
+          2.1212593e-21,
+          1.2988967e-37,
+          3.4642794e-05
+        ],
+        0.00801817
+      ],
+      "right_finger3_link1": [
+        [
+          2.0003946e-20,
+          -0.0012000001,
+          -0.00087331082,
+          -7.5588199e-19,
+          -0.0012000001,
+          -0.01354449
+        ],
+        0.009388893
+      ],
+      "right_finger3_link2": [
+        [
+          1.43177e-05,
+          1.68479e-07,
+          -0.003500009,
+          -3.205759e-06,
+          1.684791e-07,
+          -0.03710302
+        ],
+        0.007507256
+      ],
+      "right_finger3_link3": [
+        [
+          -1.805026e-18,
+          -1.1052597e-34,
+          -0.029478312,
+          2.1212593e-21,
+          1.2988967e-37,
+          3.4642794e-05
+        ],
+        0.00801817
+      ],
+      "right_finger4_link1": [
+        [
+          2.0003946e-20,
+          -0.0012000001,
+          -0.00087331082,
+          -7.5588199e-19,
+          -0.0012000001,
+          -0.01354449
+        ],
+        0.009388893
+      ],
+      "right_finger4_link2": [
+        [
+          1.43177e-05,
+          1.68479e-07,
+          -0.003500009,
+          -3.205759e-06,
+          1.684791e-07,
+          -0.03710302
+        ],
+        0.007507256
+      ],
+      "right_finger4_link3": [
+        [
+          -1.805026e-18,
+          -1.1052597e-34,
+          -0.029478312,
+          2.1212593e-21,
+          1.2988967e-37,
+          3.4642794e-05
+        ],
+        0.00801817
+      ],
+      "right_finger5_link1": [
+        [
+          2.0003975e-20,
+          -0.0012000005,
+          -0.00087331082,
+          -7.5588196e-19,
+          -0.0012000005,
+          -0.01354449
+        ],
+        0.009407771
+      ],
+      "right_finger5_link2": [
+        [
+          -2.479326e-08,
+          9.787299e-07,
+          -0.03333651,
+          -2.479326e-08,
+          9.787299e-07,
+          -0.003263492
+        ],
+        0.007500022
+      ],
+      "right_finger5_link3": [
+        [
+          -1.6782627e-18,
+          -1.0276395e-34,
+          -0.02740811,
+          -2.177578e-21,
+          -1.333382e-37,
+          -3.5562547e-05
+        ],
+        0.008049908
+      ]
+    },
+    "PEN_SPIN_HAND2_MIT_KP": 3.0,
+    "PEN_SPIN_HAND2_MIT_KD": [
+      0.075,
+      0.07,
+      0.05,
+      0.05
+    ],
+    "PEN_SPIN_HAND2_AMPS_PER_MIT_UNIT": 1.9114709702965849,
+    "PEN_SPIN_HAND2_TORQUE_CONSTANT": [
+      0.4136,
+      0.3545,
+      0.2216,
+      0.1329,
+      0.4136,
+      0.1673,
+      0.1673,
+      0.1673,
+      0.4136,
+      0.1673,
+      0.1673,
+      0.1673,
+      0.4136,
+      0.1673,
+      0.1673,
+      0.1673,
+      0.4461,
+      0.1115,
+      0.1115,
+      0.1115
+    ],
+    "PEN_SPIN_HAND2_ARMATURE": [
+      0.00024776948539584,
+      0.00020720700139968,
+      0.00012912503586048,
+      7.739132190912e-05,
+      0.00024776948539584,
+      3.904132489344e-05,
+      3.904132489344e-05,
+      3.904132489344e-05,
+      0.00024776948539584,
+      3.904132489344e-05,
+      3.904132489344e-05,
+      3.904132489344e-05,
+      0.00024776948539584,
+      3.904132489344e-05,
+      3.904132489344e-05,
+      3.904132489344e-05,
+      9.943990816896e-05,
+      2.697100022592e-05,
+      2.697100022592e-05,
+      2.697100022592e-05
+    ],
+    "PEN_SPIN_HAND2_TORQUE_LIMIT": [
+      0.8272,
+      0.709,
+      0.4432,
+      0.2658,
+      0.8272,
+      0.3346,
+      0.3346,
+      0.3346,
+      0.8272,
+      0.3346,
+      0.3346,
+      0.3346,
+      0.8272,
+      0.3346,
+      0.3346,
+      0.3346,
+      0.8922,
+      0.223,
+      0.223,
+      0.223
+    ]
+  },
+  "initialization": "Apply default_joint_pos and matching ctrl on reset. The init_state key is not automatic.",
+  "source": "wuji-mjlab 2026.12.25; wuji-hand2-2-description 2026.12.21",
+  "pen_spin": {
+    "scene": "hand2/mjcf/pen_spin.xml",
+    "joint_names": [
+      "right_finger1_joint1",
+      "right_finger1_joint2",
+      "right_finger1_joint3",
+      "right_finger1_joint4",
+      "right_finger2_joint1",
+      "right_finger2_joint2",
+      "right_finger2_joint3",
+      "right_finger2_joint4",
+      "right_finger3_joint1",
+      "right_finger3_joint2",
+      "right_finger3_joint3",
+      "right_finger3_joint4",
+      "right_finger4_joint1",
+      "right_finger4_joint2",
+      "right_finger4_joint3",
+      "right_finger4_joint4",
+      "right_finger5_joint1",
+      "right_finger5_joint2",
+      "right_finger5_joint3",
+      "right_finger5_joint4"
+    ],
+    "link_names": [
+      "right_palm_link",
+      "right_finger1_link1",
+      "right_finger1_link2",
+      "right_finger1_link3",
+      "right_finger1_link4",
+      "right_finger2_link1",
+      "right_finger2_link2",
+      "right_finger2_link3",
+      "right_finger2_link4",
+      "right_finger3_link1",
+      "right_finger3_link2",
+      "right_finger3_link3",
+      "right_finger3_link4",
+      "right_finger4_link1",
+      "right_finger4_link2",
+      "right_finger4_link3",
+      "right_finger4_link4",
+      "right_finger5_link1",
+      "right_finger5_link2",
+      "right_finger5_link3",
+      "right_finger5_link4"
+    ],
+    "fixed_wrist_pose_wxyz": [
+      -0.028110361960901435,
+      0.00300004,
+      0.4952974018391883,
+      0.5416752204197018,
+      0.45451947767204376,
+      0.45451947767204376,
+      0.5416752204197018
+    ],
+    "default_joint_pos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pen_body_name": "cube",
+    "pen_joint_name": "cube_freejoint",
+    "shaft_axis": [
+      1,
+      0,
+      0
+    ],
+    "axis_point_radius_m": 0.1,
+    "object_mass_kg": 0.03,
+    "object_diaginertia": [
+      1.170436155011558e-06,
+      0.00019457895725948811,
+      0.00019457895725948811
+    ],
+    "nominal_object_pos": [
+      -0.13353706436879947,
+      0.0030000399999999964,
+      0.5173248941929836
+    ],
+    "nominal_object_quat_wxyz": [
+      0.5416752204197018,
+      0.45451947767204376,
+      0.45451947767204376,
+      0.5416752204197018
+    ],
+    "calibration": [
+      {
+        "joint": "right_finger1_joint1",
+        "kp": 2.371753179944003,
+        "kv": 0.05929382949860006,
+        "actuator_torque_limit": 0.8272,
+        "joint_torque_limit": 0.8272
+      },
+      {
+        "joint": "right_finger1_joint2",
+        "kp": 2.032849376910418,
+        "kv": 0.04743315212790976,
+        "actuator_torque_limit": 0.709,
+        "joint_torque_limit": 0.709
+      },
+      {
+        "joint": "right_finger1_joint3",
+        "kp": 1.2707459010531696,
+        "kv": 0.02117909835088616,
+        "actuator_torque_limit": 0.4432,
+        "joint_torque_limit": 0.4432
+      },
+      {
+        "joint": "right_finger1_joint4",
+        "kp": 0.7621034758572484,
+        "kv": 0.012701724597620806,
+        "actuator_torque_limit": 0.2658,
+        "joint_torque_limit": 0.2658
+      },
+      {
+        "joint": "right_finger2_joint1",
+        "kp": 2.371753179944003,
+        "kv": 0.05929382949860006,
+        "actuator_torque_limit": 0.8272,
+        "joint_torque_limit": 0.8272
+      },
+      {
+        "joint": "right_finger2_joint2",
+        "kp": 0.959367279991856,
+        "kv": 0.02238523653314331,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger2_joint3",
+        "kp": 0.959367279991856,
+        "kv": 0.015989454666530935,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger2_joint4",
+        "kp": 0.959367279991856,
+        "kv": 0.015989454666530935,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger3_joint1",
+        "kp": 2.371753179944003,
+        "kv": 0.05929382949860006,
+        "actuator_torque_limit": 0.8272,
+        "joint_torque_limit": 0.8272
+      },
+      {
+        "joint": "right_finger3_joint2",
+        "kp": 0.959367279991856,
+        "kv": 0.02238523653314331,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger3_joint3",
+        "kp": 0.959367279991856,
+        "kv": 0.015989454666530935,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger3_joint4",
+        "kp": 0.959367279991856,
+        "kv": 0.015989454666530935,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger4_joint1",
+        "kp": 2.371753179944003,
+        "kv": 0.05929382949860006,
+        "actuator_torque_limit": 0.8272,
+        "joint_torque_limit": 0.8272
+      },
+      {
+        "joint": "right_finger4_joint2",
+        "kp": 0.959367279991856,
+        "kv": 0.02238523653314331,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger4_joint3",
+        "kp": 0.959367279991856,
+        "kv": 0.015989454666530935,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger4_joint4",
+        "kp": 0.959367279991856,
+        "kv": 0.015989454666530935,
+        "actuator_torque_limit": 0.3346,
+        "joint_torque_limit": 0.3346
+      },
+      {
+        "joint": "right_finger5_joint1",
+        "kp": 2.5581215995479196,
+        "kv": 0.06395303998869799,
+        "actuator_torque_limit": 0.8922,
+        "joint_torque_limit": 0.8922
+      },
+      {
+        "joint": "right_finger5_joint2",
+        "kp": 0.6393870395642076,
+        "kv": 0.014919030923164846,
+        "actuator_torque_limit": 0.223,
+        "joint_torque_limit": 0.223
+      },
+      {
+        "joint": "right_finger5_joint3",
+        "kp": 0.6393870395642076,
+        "kv": 0.01065645065940346,
+        "actuator_torque_limit": 0.223,
+        "joint_torque_limit": 0.223
+      },
+      {
+        "joint": "right_finger5_joint4",
+        "kp": 0.6393870395642076,
+        "kv": 0.01065645065940346,
+        "actuator_torque_limit": 0.223,
+        "joint_torque_limit": 0.223
+      }
+    ],
+    "initialization": "Nominal placement only; reset from a loaded clip before tracking."
+  }
+}

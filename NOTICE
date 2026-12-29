@@ -1,0 +1,20 @@
+Wuji-MXLab
+
+Wuji-MXLab adapts Hand 2 task implementations from Wuji-MJLab and includes
+pen-spin reference trajectories distributed by Wuji Technology Co., Ltd.
+
+    Wuji-MJLab (WUJI Hand RL Training Framework)
+    Copyright 2026 Wuji Technology Co., Ltd.
+    https://github.com/wuji-technology/wuji-mjlab
+    Apache License, Version 2.0
+
+The tasks have been adapted for MotrixLab and MotrixSim. The upstream
+NOTICE reproduced in data/pen_spin/NOTICE-source refers to Wuji-MJLab.
+Its list of third-party software is not a list of components bundled with
+or required by Wuji-MXLab. See pyproject.toml for project dependencies.
+
+Third-party assets retain their own licenses and notices:
+    Reference data: data/pen_spin/README.md
+    Robot and task models: src/wuji_mxlab/assets/NOTICE.md
+    Visual resources: src/wuji_mxlab/assets/visual/NOTICE.md
+    Environment lighting: src/wuji_mxlab/assets/visual/HDR-SOURCE.md
