@@ -83,7 +83,10 @@ def object_velocity_from_pose(pose: torch.Tensor, *, frame_dt: float) -> tuple[t
 
 def axis_points(pose: torch.Tensor, radius_m: float = 0.10, *, bounded_scale_m: float | None = None) -> torch.Tensor:
     """Shaft points from build-validated geometry; shaft roll carries no information."""
-    local = pose.new_tensor([[radius_m, 0, 0], [-radius_m, 0, 0]])
+    # Avoid a host-to-device copy when called inside a captured CUDA graph.
+    local = pose.new_zeros((2, 3))
+    local[0, 0].fill_(radius_m)
+    local[1, 0].fill_(-radius_m)
     q = pose[..., None, 3:].expand(*pose.shape[:-1], 2, 4)
     points = _apply(q, local.expand(*pose.shape[:-1], 2, 3)) + pose[..., None, :3]
     if bounded_scale_m is not None:

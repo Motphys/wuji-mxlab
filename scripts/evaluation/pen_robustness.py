@@ -411,7 +411,7 @@ def evaluate_manifest(
     from evaluate_pen_spin import EvaluationPenEnv
 
     from wuji_mxlab.tasks.pen_spin.pen_spin_env_cfg import pen_evaluation_cfg
-    from wuji_mxlab.utils.play_runner import load_actor
+    from wuji_mxlab.utils.play_runner import load_actor, pen_action
 
     manifest_path = Path(manifest_path)
     cases = load_manifest(manifest_path, clips_root)
@@ -544,9 +544,7 @@ def evaluate_manifest(
                     for step in range(budget):
                         freeze.before_step(action_term, step)
                         env.freeze_previous_targets = action_term.targets.clone()
-                        action = (
-                            torch.zeros(1, env.action_space.shape[0]) if actor is None else actor.mean(state.obs.policy)
-                        )
+                        action = pen_action(actor, env, state.obs.policy)
                         state = env.step(action)
                         if stats.outcome != "unfinished":
                             break

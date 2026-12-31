@@ -1,4 +1,4 @@
-"""Evaluate a Wuji APPO checkpoint using its saved task and print a short summary."""
+"""Evaluate a Wuji checkpoint using its saved task and print a short summary."""
 
 import math
 
@@ -21,7 +21,9 @@ def main() -> None:
         env, algo = task["env"], task["algo"]
     except (OSError, ValueError, yaml.YAMLError, KeyError, TypeError) as exc:
         parser.error(f"Cannot read task.env and task.algo from training config: {exc}")
-    if algo != "appo" or env not in ("wuji-hand2-reorient", PEN_TASK, SINGLE_AXIS_TASK):
+    if algo == "supermimic" and env in (PEN_TASK + "-supermimic", "wuji-hand2-reorient-supermimic"):
+        env = env.removesuffix("-supermimic")
+    elif algo != "appo" or env not in ("wuji-hand2-reorient", PEN_TASK, SINGLE_AXIS_TASK):
         parser.error(f"Unsupported Wuji task: {env}/{algo}")
     if args.steps < 1 or args.num_envs < 1:
         parser.error("--steps and --num-envs must be positive")

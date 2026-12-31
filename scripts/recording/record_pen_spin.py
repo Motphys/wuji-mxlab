@@ -11,7 +11,7 @@ from motrix_env_core.renderer import RecordConfig
 
 from wuji_mxlab.tasks.pen_spin.motion import load_motion
 from wuji_mxlab.tasks.pen_spin.pen_spin_env_cfg import pen_evaluation_cfg
-from wuji_mxlab.utils.play_runner import load_actor
+from wuji_mxlab.utils.play_runner import load_actor, pen_action
 from wuji_mxlab.visualization import configure_playback, create_recorder
 
 
@@ -55,7 +55,7 @@ def main() -> None:
     try:
         with torch.inference_mode():
             while True:
-                state = env.step(actor.mean(state.obs.policy))
+                state = env.step(pen_action(actor, env, state.obs.policy))
                 failures += int(state.terminated.sum())
                 completed += int((state.metrics["reference_end"].bool() & ~state.terminated).sum())
                 if renderer.render() is False:

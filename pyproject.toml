@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "wuji-mxlab"
 version = "0.1.0"
-description = "Wuji Hand 2 dexterous manipulation with MotrixLab and APPO"
+description = "Wuji Hand 2 dexterous manipulation with MotrixLab, APPO and SuperMimic"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 license = "Apache-2.0"
@@ -30,6 +30,7 @@ explicit = true
 torch = { index = "pytorch-cu130" }
 
 [tool.pytest.ini_options]
+testpaths = ["tests"]
 markers = ["integration: simulator and subprocess integration tests"]
 
 [tool.ruff]

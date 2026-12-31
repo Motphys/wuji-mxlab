@@ -1,0 +1,3737 @@
+{
+  "training": {
+    "hardware": "one RTX 4090, CPU simulation, GPU learning",
+    "time": "metadata creation through final learner log, including startup and compilation, excluding queue, staging and evaluation",
+    "runs": [
+      "earlier SuperMimic",
+      "repeat with current defaults"
+    ],
+    "evaluation": "CPU, TORCH_COMPILE_DISABLE=1, OMP_NUM_THREADS=1, MKL_NUM_THREADS=1",
+    "controlHz": 50,
+    "source": "wuji-mxlab working tree with MotrixLab 0.6.0",
+    "defaultCompilation": [
+      "compile_actor_kernel",
+      "compile_wm_kernel",
+      "compile_wm_norms"
+    ],
+    "extraCompilationForComparison": [
+      "compile_policy_observation",
+      "compile_value_heads"
+    ],
+    "cudaGraphs": [
+      "actor_loss",
+      "wm_loss",
+      "critic_step"
+    ]
+  },
+  "pen": {
+    "runs": [
+      {
+        "envs": 512,
+        "seed": 1,
+        "samples": 8207872,
+        "iterations": 16000,
+        "seconds": 571.0741906166077,
+        "peakMiB": 3283,
+        "checkpointSHA256": "15611844d1c5b7089f659fad7518f15a8162d5aab3c2ff8f82a0da62187904bd",
+        "lastStep": 16000,
+        "nonfiniteActor": 0.0,
+        "steadyStepsPerSecond": 21915.50199245502,
+        "UTD": 1.0,
+        "wmWindow": 3,
+        "horizon": 16,
+        "first100Seconds": 199.13488459587097,
+        "wmInputs": 214,
+        "groups": {
+          "5ms": {
+            "nominal": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 4.820594310760498,
+              "meanAxisDeg": 3.511631965637207,
+              "maxPositionMm": 17.38115119934082,
+              "maxAxisDeg": 28.31633186340332,
+              "jointVelocityRms7To10RadS": 0.7441482120197048,
+              "fingertipRms7To10Mm": 2.011523361876016,
+              "fingertipRms4To7Mm": 1.490725812915493,
+              "fingertipRms10To25Mm": 0.8703999742554901,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.515265941619873,
+                  "meanAxisDeg": 3.540037155151367,
+                  "maxPositionMm": 15.26573657989502,
+                  "maxAxisDeg": 17.427114486694336,
+                  "jointVelocityRms7To10RadS": 0.674133059717307,
+                  "fingertipRms7To10Mm": 1.6271105445855518,
+                  "fingertipRms4To7Mm": 1.3422994892874536,
+                  "fingertipRms10To25Mm": 0.8858704543865955,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.513481140136719,
+                  "meanAxisDeg": 3.9554760456085205,
+                  "maxPositionMm": 15.537126541137695,
+                  "maxAxisDeg": 18.56325340270996,
+                  "jointVelocityRms7To10RadS": 0.7519230902266679,
+                  "fingertipRms7To10Mm": 1.9913241685982246,
+                  "fingertipRms4To7Mm": 1.5818652312096737,
+                  "fingertipRms10To25Mm": 1.0560440281013583,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 3.837177276611328,
+                  "meanAxisDeg": 2.991556406021118,
+                  "maxPositionMm": 13.173330307006836,
+                  "maxAxisDeg": 14.442410469055176,
+                  "jointVelocityRms7To10RadS": 0.6626877582833379,
+                  "fingertipRms7To10Mm": 1.7353884307494403,
+                  "fingertipRms4To7Mm": 1.202661175654724,
+                  "fingertipRms10To25Mm": 0.7358656482354627,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.9359331130981445,
+                  "meanAxisDeg": 2.8850183486938477,
+                  "maxPositionMm": 14.285740852355957,
+                  "maxAxisDeg": 15.236275672912598,
+                  "jointVelocityRms7To10RadS": 0.7910456780285762,
+                  "fingertipRms7To10Mm": 2.098175015255686,
+                  "fingertipRms4To7Mm": 1.2701302802077785,
+                  "fingertipRms10To25Mm": 0.6972085485583251,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.493760108947754,
+                  "meanAxisDeg": 2.888862133026123,
+                  "maxPositionMm": 15.85660457611084,
+                  "maxAxisDeg": 21.776796340942383,
+                  "jointVelocityRms7To10RadS": 0.6181180043304993,
+                  "fingertipRms7To10Mm": 1.5903805284107868,
+                  "fingertipRms4To7Mm": 1.3960595651022967,
+                  "fingertipRms10To25Mm": 0.8274007865573478,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 3.984682321548462,
+                  "meanAxisDeg": 3.122997760772705,
+                  "maxPositionMm": 12.275628089904785,
+                  "maxAxisDeg": 18.911670684814453,
+                  "jointVelocityRms7To10RadS": 0.6302544959403991,
+                  "fingertipRms7To10Mm": 1.5823343998641115,
+                  "fingertipRms4To7Mm": 1.4751578543284616,
+                  "fingertipRms10To25Mm": 0.7540297052020621,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.646608829498291,
+                  "meanAxisDeg": 4.081152439117432,
+                  "maxPositionMm": 16.518491744995117,
+                  "maxAxisDeg": 28.31633186340332,
+                  "jointVelocityRms7To10RadS": 0.6988379220772329,
+                  "fingertipRms7To10Mm": 1.7550867932526115,
+                  "fingertipRms4To7Mm": 1.4574821447372004,
+                  "fingertipRms10To25Mm": 1.0640374390574123,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.7782158851623535,
+                  "meanAxisDeg": 4.442162036895752,
+                  "maxPositionMm": 17.38115119934082,
+                  "maxAxisDeg": 26.519174575805664,
+                  "jointVelocityRms7To10RadS": 0.9183690009318298,
+                  "fingertipRms7To10Mm": 2.7524424445659097,
+                  "fingertipRms4To7Mm": 1.9655832824314488,
+                  "fingertipRms10To25Mm": 0.8640637930695656,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.818416118621826,
+                  "meanAxisDeg": 3.913309097290039,
+                  "maxPositionMm": 14.14504337310791,
+                  "maxAxisDeg": 16.168617248535156,
+                  "jointVelocityRms7To10RadS": 0.8794280866813238,
+                  "fingertipRms7To10Mm": 2.5649910859930114,
+                  "fingertipRms4To7Mm": 1.6542057660021954,
+                  "fingertipRms10To25Mm": 0.9455582768423018,
+                  "steps": 990
+                }
+              ]
+            },
+            "combined": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 4.984035491943359,
+              "meanAxisDeg": 3.56264066696167,
+              "maxPositionMm": 22.47353172302246,
+              "maxAxisDeg": 29.26169776916504,
+              "jointVelocityRms7To10RadS": 0.7366801898296441,
+              "fingertipRms7To10Mm": 1.9774062836263295,
+              "fingertipRms4To7Mm": 1.486018875059735,
+              "fingertipRms10To25Mm": 0.8480944313299532,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.119391441345215,
+                  "meanAxisDeg": 3.5670342445373535,
+                  "maxPositionMm": 17.178115844726562,
+                  "maxAxisDeg": 24.476303100585938,
+                  "jointVelocityRms7To10RadS": 0.7003316939168621,
+                  "fingertipRms7To10Mm": 1.6931465999247548,
+                  "fingertipRms4To7Mm": 1.3603318765552734,
+                  "fingertipRms10To25Mm": 0.891390214533188,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.639612197875977,
+                  "meanAxisDeg": 3.8973443508148193,
+                  "maxPositionMm": 12.498230934143066,
+                  "maxAxisDeg": 19.671092987060547,
+                  "jointVelocityRms7To10RadS": 0.6770789180322728,
+                  "fingertipRms7To10Mm": 1.7588062447366628,
+                  "fingertipRms4To7Mm": 1.5022872117075348,
+                  "fingertipRms10To25Mm": 0.8738518765771397,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.180075168609619,
+                  "meanAxisDeg": 3.0639803409576416,
+                  "maxPositionMm": 14.871394157409668,
+                  "maxAxisDeg": 16.0533390045166,
+                  "jointVelocityRms7To10RadS": 0.6536708530944064,
+                  "fingertipRms7To10Mm": 1.7075013721316021,
+                  "fingertipRms4To7Mm": 1.204151453528412,
+                  "fingertipRms10To25Mm": 0.7304496184884959,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.455711841583252,
+                  "meanAxisDeg": 2.883575916290283,
+                  "maxPositionMm": 12.121374130249023,
+                  "maxAxisDeg": 16.16510772705078,
+                  "jointVelocityRms7To10RadS": 0.7051939114500874,
+                  "fingertipRms7To10Mm": 1.8655421286808005,
+                  "fingertipRms4To7Mm": 1.1869322670388747,
+                  "fingertipRms10To25Mm": 0.6416568074445508,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.87880277633667,
+                  "meanAxisDeg": 3.0319783687591553,
+                  "maxPositionMm": 15.263325691223145,
+                  "maxAxisDeg": 22.675090789794922,
+                  "jointVelocityRms7To10RadS": 0.6696401082453164,
+                  "fingertipRms7To10Mm": 1.7598898627527078,
+                  "fingertipRms4To7Mm": 1.423310319530793,
+                  "fingertipRms10To25Mm": 0.8152445574923198,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.245391368865967,
+                  "meanAxisDeg": 3.0689644813537598,
+                  "maxPositionMm": 12.528376579284668,
+                  "maxAxisDeg": 19.19721031188965,
+                  "jointVelocityRms7To10RadS": 0.6455151446272022,
+                  "fingertipRms7To10Mm": 1.6481004306754246,
+                  "fingertipRms4To7Mm": 1.4715710710848007,
+                  "fingertipRms10To25Mm": 0.7844932809218397,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.932916641235352,
+                  "meanAxisDeg": 4.077882289886475,
+                  "maxPositionMm": 18.76984977722168,
+                  "maxAxisDeg": 29.26169776916504,
+                  "jointVelocityRms7To10RadS": 0.6803449779947423,
+                  "fingertipRms7To10Mm": 1.7045141120292435,
+                  "fingertipRms4To7Mm": 1.4243944718119128,
+                  "fingertipRms10To25Mm": 1.0724360096937207,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.666774749755859,
+                  "meanAxisDeg": 4.536442279815674,
+                  "maxPositionMm": 22.47353172302246,
+                  "maxAxisDeg": 26.58946990966797,
+                  "jointVelocityRms7To10RadS": 0.9617189307668011,
+                  "fingertipRms7To10Mm": 2.8171838443657626,
+                  "fingertipRms4To7Mm": 2.0378205485663514,
+                  "fingertipRms10To25Mm": 0.8595428849122968,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.002893924713135,
+                  "meanAxisDeg": 4.1388444900512695,
+                  "maxPositionMm": 14.669112205505371,
+                  "maxAxisDeg": 17.64263916015625,
+                  "jointVelocityRms7To10RadS": 0.8656574951983511,
+                  "fingertipRms7To10Mm": 2.4665232002786355,
+                  "fingertipRms4To7Mm": 1.6545964943731557,
+                  "fingertipRms10To25Mm": 0.9339769182054585,
+                  "steps": 990
+                }
+              ]
+            }
+          },
+          "10ms": {
+            "nominal": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 4.734748363494873,
+              "meanAxisDeg": 3.459383726119995,
+              "maxPositionMm": 30.0916805267334,
+              "maxAxisDeg": 24.981290817260742,
+              "jointVelocityRms7To10RadS": 0.9187338069053121,
+              "fingertipRms7To10Mm": 2.2285277642520747,
+              "fingertipRms4To7Mm": 1.5143520824893721,
+              "fingertipRms10To25Mm": 0.973977995738879,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.574162483215332,
+                  "meanAxisDeg": 3.246753692626953,
+                  "maxPositionMm": 15.053886413574219,
+                  "maxAxisDeg": 15.829073905944824,
+                  "jointVelocityRms7To10RadS": 0.795350887326389,
+                  "fingertipRms7To10Mm": 1.853301073404844,
+                  "fingertipRms4To7Mm": 1.4616513570856868,
+                  "fingertipRms10To25Mm": 1.0197013766092284,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.457820415496826,
+                  "meanAxisDeg": 3.897186040878296,
+                  "maxPositionMm": 13.447104454040527,
+                  "maxAxisDeg": 18.929576873779297,
+                  "jointVelocityRms7To10RadS": 0.8371815403387503,
+                  "fingertipRms7To10Mm": 1.9785317232244557,
+                  "fingertipRms4To7Mm": 1.5253107409284723,
+                  "fingertipRms10To25Mm": 1.0256724479422192,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 3.9932615756988525,
+                  "meanAxisDeg": 3.1066248416900635,
+                  "maxPositionMm": 14.224212646484375,
+                  "maxAxisDeg": 20.479469299316406,
+                  "jointVelocityRms7To10RadS": 0.8861066729247562,
+                  "fingertipRms7To10Mm": 2.128431279612361,
+                  "fingertipRms4To7Mm": 1.2727612425501682,
+                  "fingertipRms10To25Mm": 0.9187161219966637,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.020721912384033,
+                  "meanAxisDeg": 2.732598304748535,
+                  "maxPositionMm": 12.366308212280273,
+                  "maxAxisDeg": 24.981290817260742,
+                  "jointVelocityRms7To10RadS": 0.8900302198988868,
+                  "fingertipRms7To10Mm": 2.1406403315131373,
+                  "fingertipRms4To7Mm": 1.2269283094860621,
+                  "fingertipRms10To25Mm": 0.7649319084307833,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.646753311157227,
+                  "meanAxisDeg": 2.877237558364868,
+                  "maxPositionMm": 14.784143447875977,
+                  "maxAxisDeg": 23.901273727416992,
+                  "jointVelocityRms7To10RadS": 0.831762699332736,
+                  "fingertipRms7To10Mm": 1.928359968193025,
+                  "fingertipRms4To7Mm": 1.4898380331061294,
+                  "fingertipRms10To25Mm": 0.9935910587403934,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.175734043121338,
+                  "meanAxisDeg": 2.9676053524017334,
+                  "maxPositionMm": 11.804951667785645,
+                  "maxAxisDeg": 13.075872421264648,
+                  "jointVelocityRms7To10RadS": 0.8543009886557671,
+                  "fingertipRms7To10Mm": 1.980983188304546,
+                  "fingertipRms4To7Mm": 1.4892764105846694,
+                  "fingertipRms10To25Mm": 0.9266456646965091,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.334216594696045,
+                  "meanAxisDeg": 4.02404260635376,
+                  "maxPositionMm": 15.974892616271973,
+                  "maxAxisDeg": 21.314395904541016,
+                  "jointVelocityRms7To10RadS": 0.7757686111015043,
+                  "fingertipRms7To10Mm": 1.709644194593477,
+                  "fingertipRms4To7Mm": 1.3589092338214124,
+                  "fingertipRms10To25Mm": 1.1257865155204665,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.614657402038574,
+                  "meanAxisDeg": 4.397366046905518,
+                  "maxPositionMm": 30.0916805267334,
+                  "maxAxisDeg": 21.471303939819336,
+                  "jointVelocityRms7To10RadS": 1.1957180688326883,
+                  "fingertipRms7To10Mm": 3.1388706806099647,
+                  "fingertipRms4To7Mm": 2.0568759771373153,
+                  "fingertipRms10To25Mm": 1.026411957025171,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.115320205688477,
+                  "meanAxisDeg": 4.103856086730957,
+                  "maxPositionMm": 16.198959350585938,
+                  "maxAxisDeg": 17.154756546020508,
+                  "jointVelocityRms7To10RadS": 1.0985184819056601,
+                  "fingertipRms7To10Mm": 2.761147129964961,
+                  "fingertipRms4To7Mm": 1.655670621626978,
+                  "fingertipRms10To25Mm": 0.9729375017059162,
+                  "steps": 990
+                }
+              ]
+            },
+            "combined": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 4.917081832885742,
+              "meanAxisDeg": 3.4662282466888428,
+              "maxPositionMm": 19.641889572143555,
+              "maxAxisDeg": 29.205936431884766,
+              "jointVelocityRms7To10RadS": 0.9383352898005871,
+              "fingertipRms7To10Mm": 2.294136624614724,
+              "fingertipRms4To7Mm": 1.5596292078472294,
+              "fingertipRms10To25Mm": 0.9701911302830732,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.624993324279785,
+                  "meanAxisDeg": 3.384692668914795,
+                  "maxPositionMm": 17.500228881835938,
+                  "maxAxisDeg": 20.475027084350586,
+                  "jointVelocityRms7To10RadS": 0.8487008558193053,
+                  "fingertipRms7To10Mm": 1.952173992544412,
+                  "fingertipRms4To7Mm": 1.4095544269354954,
+                  "fingertipRms10To25Mm": 1.0443453885153438,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.368781089782715,
+                  "meanAxisDeg": 3.6180880069732666,
+                  "maxPositionMm": 13.050241470336914,
+                  "maxAxisDeg": 16.478086471557617,
+                  "jointVelocityRms7To10RadS": 0.8304924494412625,
+                  "fingertipRms7To10Mm": 1.9837295613462427,
+                  "fingertipRms4To7Mm": 1.605917956307753,
+                  "fingertipRms10To25Mm": 1.0377496566454856,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.185403347015381,
+                  "meanAxisDeg": 3.056899070739746,
+                  "maxPositionMm": 16.422901153564453,
+                  "maxAxisDeg": 18.612525939941406,
+                  "jointVelocityRms7To10RadS": 0.8439706104455632,
+                  "fingertipRms7To10Mm": 1.9828080608085408,
+                  "fingertipRms4To7Mm": 1.2512748610222169,
+                  "fingertipRms10To25Mm": 0.8593814866694933,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.346924781799316,
+                  "meanAxisDeg": 2.955159902572632,
+                  "maxPositionMm": 12.723543167114258,
+                  "maxAxisDeg": 18.287317276000977,
+                  "jointVelocityRms7To10RadS": 0.918263745858194,
+                  "fingertipRms7To10Mm": 2.2346533929463663,
+                  "fingertipRms4To7Mm": 1.2419678724293775,
+                  "fingertipRms10To25Mm": 0.793653293204893,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.5758233070373535,
+                  "meanAxisDeg": 3.1546630859375,
+                  "maxPositionMm": 13.464970588684082,
+                  "maxAxisDeg": 21.193634033203125,
+                  "jointVelocityRms7To10RadS": 0.8046199726578451,
+                  "fingertipRms7To10Mm": 1.8683444068018629,
+                  "fingertipRms4To7Mm": 1.4812033345891198,
+                  "fingertipRms10To25Mm": 0.9188238603996587,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.485385894775391,
+                  "meanAxisDeg": 2.876553773880005,
+                  "maxPositionMm": 11.930814743041992,
+                  "maxAxisDeg": 21.792516708374023,
+                  "jointVelocityRms7To10RadS": 0.8310062150372224,
+                  "fingertipRms7To10Mm": 1.88864829781307,
+                  "fingertipRms4To7Mm": 1.4319609425182982,
+                  "fingertipRms10To25Mm": 0.932181049823847,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.323538780212402,
+                  "meanAxisDeg": 3.686713457107544,
+                  "maxPositionMm": 14.844195365905762,
+                  "maxAxisDeg": 22.918725967407227,
+                  "jointVelocityRms7To10RadS": 0.768748524526611,
+                  "fingertipRms7To10Mm": 1.7591619596471892,
+                  "fingertipRms4To7Mm": 1.398180431555977,
+                  "fingertipRms10To25Mm": 1.084566930049249,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.300665855407715,
+                  "meanAxisDeg": 4.345812797546387,
+                  "maxPositionMm": 19.641889572143555,
+                  "maxAxisDeg": 29.205936431884766,
+                  "jointVelocityRms7To10RadS": 1.236025240864518,
+                  "fingertipRms7To10Mm": 3.2747476453549544,
+                  "fingertipRms4To7Mm": 2.1980268943531684,
+                  "fingertipRms10To25Mm": 1.082267310829456,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.291150093078613,
+                  "meanAxisDeg": 4.2500834465026855,
+                  "maxPositionMm": 15.547595024108887,
+                  "maxAxisDeg": 19.282215118408203,
+                  "jointVelocityRms7To10RadS": 1.2114718250265286,
+                  "fingertipRms7To10Mm": 3.0941058468007228,
+                  "fingertipRms4To7Mm": 1.8528723409224626,
+                  "fingertipRms10To25Mm": 0.986465459019338,
+                  "steps": 990
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "envs": 512,
+        "seed": 1,
+        "samples": 8207872,
+        "iterations": 16000,
+        "seconds": 641.8059692382812,
+        "peakMiB": 3749,
+        "checkpointSHA256": "8dfc0edbfcb3c0a334dbcd1f17f4ffbfc36302d339ce0af4ecc1c99eb8f4ac86",
+        "lastStep": 16000,
+        "nonfiniteActor": 0.0,
+        "steadyStepsPerSecond": 20421.226363658094,
+        "UTD": 1.0,
+        "wmWindow": 3,
+        "horizon": 16,
+        "first100Seconds": 242.9055473804474,
+        "wmInputs": 507,
+        "groups": {
+          "5ms": {
+            "nominal": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 4.812051296234131,
+              "meanAxisDeg": 3.3169493675231934,
+              "maxPositionMm": 26.503986358642578,
+              "maxAxisDeg": 31.22072410583496,
+              "jointVelocityRms7To10RadS": 0.5671418083321317,
+              "fingertipRms7To10Mm": 1.4981301859380565,
+              "fingertipRms4To7Mm": 1.398369602889589,
+              "fingertipRms10To25Mm": 0.7832497959174601,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.687580585479736,
+                  "meanAxisDeg": 2.927172899246216,
+                  "maxPositionMm": 14.905488967895508,
+                  "maxAxisDeg": 16.72323989868164,
+                  "jointVelocityRms7To10RadS": 0.49103174466594085,
+                  "fingertipRms7To10Mm": 1.282069367280491,
+                  "fingertipRms4To7Mm": 1.3704601429455527,
+                  "fingertipRms10To25Mm": 0.7613159836041564,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.60274600982666,
+                  "meanAxisDeg": 3.22800612449646,
+                  "maxPositionMm": 12.693368911743164,
+                  "maxAxisDeg": 17.602378845214844,
+                  "jointVelocityRms7To10RadS": 0.48977348149875927,
+                  "fingertipRms7To10Mm": 1.2865695600287232,
+                  "fingertipRms4To7Mm": 1.4549946060755141,
+                  "fingertipRms10To25Mm": 0.8009693062913144,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 3.954181432723999,
+                  "meanAxisDeg": 2.6479856967926025,
+                  "maxPositionMm": 13.213325500488281,
+                  "maxAxisDeg": 14.910770416259766,
+                  "jointVelocityRms7To10RadS": 0.49750121992539253,
+                  "fingertipRms7To10Mm": 1.323572687457915,
+                  "fingertipRms4To7Mm": 1.2310985798572411,
+                  "fingertipRms10To25Mm": 0.7579964596765029,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.220976829528809,
+                  "meanAxisDeg": 3.479872941970825,
+                  "maxPositionMm": 10.05968189239502,
+                  "maxAxisDeg": 20.70626449584961,
+                  "jointVelocityRms7To10RadS": 0.5006408623880346,
+                  "fingertipRms7To10Mm": 1.3155995267421978,
+                  "fingertipRms4To7Mm": 1.1928016823530792,
+                  "fingertipRms10To25Mm": 0.8051236284470552,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.686681747436523,
+                  "meanAxisDeg": 2.917498826980591,
+                  "maxPositionMm": 20.26206398010254,
+                  "maxAxisDeg": 26.200529098510742,
+                  "jointVelocityRms7To10RadS": 0.43332461035601716,
+                  "fingertipRms7To10Mm": 1.176449991690294,
+                  "fingertipRms4To7Mm": 1.3698223170068682,
+                  "fingertipRms10To25Mm": 0.8137478117645169,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.083133697509766,
+                  "meanAxisDeg": 3.4152674674987793,
+                  "maxPositionMm": 15.184385299682617,
+                  "maxAxisDeg": 16.89809799194336,
+                  "jointVelocityRms7To10RadS": 0.5017062195281848,
+                  "fingertipRms7To10Mm": 1.336262441794957,
+                  "fingertipRms4To7Mm": 1.5924091647804333,
+                  "fingertipRms10To25Mm": 0.7446662516298095,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.496841907501221,
+                  "meanAxisDeg": 3.295538902282715,
+                  "maxPositionMm": 13.190865516662598,
+                  "maxAxisDeg": 16.4153995513916,
+                  "jointVelocityRms7To10RadS": 0.7158650440164466,
+                  "fingertipRms7To10Mm": 1.862458535377623,
+                  "fingertipRms4To7Mm": 1.3167333834806652,
+                  "fingertipRms10To25Mm": 0.9345887698732306,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 6.0727009773254395,
+                  "meanAxisDeg": 4.618906021118164,
+                  "maxPositionMm": 26.503986358642578,
+                  "maxAxisDeg": 31.22072410583496,
+                  "jointVelocityRms7To10RadS": 0.6329728283722968,
+                  "fingertipRms7To10Mm": 1.5963593697022302,
+                  "fingertipRms4To7Mm": 1.2964204867931446,
+                  "fingertipRms10To25Mm": 0.5845758393733582,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.60525369644165,
+                  "meanAxisDeg": 3.2866456508636475,
+                  "maxPositionMm": 13.747197151184082,
+                  "maxAxisDeg": 13.981565475463867,
+                  "jointVelocityRms7To10RadS": 0.7426978537318197,
+                  "fingertipRms7To10Mm": 2.0383912788487915,
+                  "fingertipRms4To7Mm": 1.7394606320868469,
+                  "fingertipRms10To25Mm": 0.801146647259848,
+                  "steps": 990
+                }
+              ]
+            },
+            "combined": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 5.019012451171875,
+              "meanAxisDeg": 3.3418736457824707,
+              "maxPositionMm": 23.452619552612305,
+              "maxAxisDeg": 28.945384979248047,
+              "jointVelocityRms7To10RadS": 0.5680955040107643,
+              "fingertipRms7To10Mm": 1.5068636758883194,
+              "fingertipRms4To7Mm": 1.4059445453589479,
+              "fingertipRms10To25Mm": 0.7763802270456721,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.9118781089782715,
+                  "meanAxisDeg": 2.8709418773651123,
+                  "maxPositionMm": 14.513033866882324,
+                  "maxAxisDeg": 15.416565895080566,
+                  "jointVelocityRms7To10RadS": 0.4845714416513059,
+                  "fingertipRms7To10Mm": 1.2778296228314479,
+                  "fingertipRms4To7Mm": 1.3490660075660101,
+                  "fingertipRms10To25Mm": 0.7415277726578865,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.0515828132629395,
+                  "meanAxisDeg": 3.205589771270752,
+                  "maxPositionMm": 11.713558197021484,
+                  "maxAxisDeg": 16.84830665588379,
+                  "jointVelocityRms7To10RadS": 0.4903529353601284,
+                  "fingertipRms7To10Mm": 1.243787092225491,
+                  "fingertipRms4To7Mm": 1.472968542715612,
+                  "fingertipRms10To25Mm": 0.7522353948757826,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 3.902827739715576,
+                  "meanAxisDeg": 2.714045763015747,
+                  "maxPositionMm": 12.304931640625,
+                  "maxAxisDeg": 12.822644233703613,
+                  "jointVelocityRms7To10RadS": 0.4889873052215778,
+                  "fingertipRms7To10Mm": 1.2890009558146567,
+                  "fingertipRms4To7Mm": 1.2140762743956046,
+                  "fingertipRms10To25Mm": 0.7597929067607864,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.051998138427734,
+                  "meanAxisDeg": 3.6107277870178223,
+                  "maxPositionMm": 10.30191707611084,
+                  "maxAxisDeg": 20.718597412109375,
+                  "jointVelocityRms7To10RadS": 0.5371998091414386,
+                  "fingertipRms7To10Mm": 1.4045783723690588,
+                  "fingertipRms4To7Mm": 1.239995354888813,
+                  "fingertipRms10To25Mm": 0.8358999061930308,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.166182994842529,
+                  "meanAxisDeg": 2.935742139816284,
+                  "maxPositionMm": 18.092098236083984,
+                  "maxAxisDeg": 23.03422737121582,
+                  "jointVelocityRms7To10RadS": 0.4853275504546839,
+                  "fingertipRms7To10Mm": 1.299966328278607,
+                  "fingertipRms4To7Mm": 1.2857724894905778,
+                  "fingertipRms10To25Mm": 0.805778578774601,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.008976459503174,
+                  "meanAxisDeg": 3.4299347400665283,
+                  "maxPositionMm": 13.937396049499512,
+                  "maxAxisDeg": 16.630203247070312,
+                  "jointVelocityRms7To10RadS": 0.522193393738658,
+                  "fingertipRms7To10Mm": 1.361806179903546,
+                  "fingertipRms4To7Mm": 1.614884478852084,
+                  "fingertipRms10To25Mm": 0.7340902071638501,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.472201824188232,
+                  "meanAxisDeg": 3.4348442554473877,
+                  "maxPositionMm": 15.035306930541992,
+                  "maxAxisDeg": 16.328262329101562,
+                  "jointVelocityRms7To10RadS": 0.7099714369167205,
+                  "fingertipRms7To10Mm": 1.8744625964495216,
+                  "fingertipRms4To7Mm": 1.3573426146785115,
+                  "fingertipRms10To25Mm": 0.902871414907771,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 6.499380111694336,
+                  "meanAxisDeg": 4.409485816955566,
+                  "maxPositionMm": 23.452619552612305,
+                  "maxAxisDeg": 28.945384979248047,
+                  "jointVelocityRms7To10RadS": 0.5210667453523125,
+                  "fingertipRms7To10Mm": 1.376836406687299,
+                  "fingertipRms4To7Mm": 1.2421495008930623,
+                  "fingertipRms10To25Mm": 0.5620525410446541,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.364136695861816,
+                  "meanAxisDeg": 3.39136004447937,
+                  "maxPositionMm": 14.989336013793945,
+                  "maxAxisDeg": 19.19059181213379,
+                  "jointVelocityRms7To10RadS": 0.775857679260272,
+                  "fingertipRms7To10Mm": 2.1300113382393207,
+                  "fingertipRms4To7Mm": 1.8199282268137575,
+                  "fingertipRms10To25Mm": 0.8264809820519556,
+                  "steps": 990
+                }
+              ]
+            }
+          },
+          "10ms": {
+            "nominal": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 4.685830593109131,
+              "meanAxisDeg": 3.2238759994506836,
+              "maxPositionMm": 27.49131202697754,
+              "maxAxisDeg": 39.27558898925781,
+              "jointVelocityRms7To10RadS": 0.6625833990466511,
+              "fingertipRms7To10Mm": 1.6360716831614457,
+              "fingertipRms4To7Mm": 1.409717633855212,
+              "fingertipRms10To25Mm": 0.8724158053019335,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.637720108032227,
+                  "meanAxisDeg": 2.941932439804077,
+                  "maxPositionMm": 11.9950532913208,
+                  "maxAxisDeg": 16.262588500976562,
+                  "jointVelocityRms7To10RadS": 0.595324756342258,
+                  "fingertipRms7To10Mm": 1.4378158278474107,
+                  "fingertipRms4To7Mm": 1.3993875924575554,
+                  "fingertipRms10To25Mm": 0.8321382387564531,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.3596720695495605,
+                  "meanAxisDeg": 3.3041062355041504,
+                  "maxPositionMm": 10.25281810760498,
+                  "maxAxisDeg": 19.8581600189209,
+                  "jointVelocityRms7To10RadS": 0.5859801448019953,
+                  "fingertipRms7To10Mm": 1.4842089067154,
+                  "fingertipRms4To7Mm": 1.5129188892587624,
+                  "fingertipRms10To25Mm": 0.8513154959089181,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.015291690826416,
+                  "meanAxisDeg": 2.615455150604248,
+                  "maxPositionMm": 13.716708183288574,
+                  "maxAxisDeg": 13.653931617736816,
+                  "jointVelocityRms7To10RadS": 0.5934002111940825,
+                  "fingertipRms7To10Mm": 1.4844116752453644,
+                  "fingertipRms4To7Mm": 1.1930140641809717,
+                  "fingertipRms10To25Mm": 0.8362942477094522,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.061237812042236,
+                  "meanAxisDeg": 3.4798431396484375,
+                  "maxPositionMm": 10.902544021606445,
+                  "maxAxisDeg": 20.61873435974121,
+                  "jointVelocityRms7To10RadS": 0.5860377155183822,
+                  "fingertipRms7To10Mm": 1.4408528122857984,
+                  "fingertipRms4To7Mm": 1.2128869553507478,
+                  "fingertipRms10To25Mm": 0.9157510931760094,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.566461563110352,
+                  "meanAxisDeg": 2.965226888656616,
+                  "maxPositionMm": 14.446948051452637,
+                  "maxAxisDeg": 23.20114517211914,
+                  "jointVelocityRms7To10RadS": 0.6338513495554783,
+                  "fingertipRms7To10Mm": 1.5682842199452351,
+                  "fingertipRms4To7Mm": 1.4007072186144727,
+                  "fingertipRms10To25Mm": 0.9317262850799762,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.824919700622559,
+                  "meanAxisDeg": 3.2385215759277344,
+                  "maxPositionMm": 15.435707092285156,
+                  "maxAxisDeg": 16.96824073791504,
+                  "jointVelocityRms7To10RadS": 0.5967920226438679,
+                  "fingertipRms7To10Mm": 1.4878085991550782,
+                  "fingertipRms4To7Mm": 1.6499349593069137,
+                  "fingertipRms10To25Mm": 0.8268878203952912,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.2648539543151855,
+                  "meanAxisDeg": 3.007802724838257,
+                  "maxPositionMm": 13.8622407913208,
+                  "maxAxisDeg": 17.174890518188477,
+                  "jointVelocityRms7To10RadS": 0.7834065344470186,
+                  "fingertipRms7To10Mm": 1.824957872413382,
+                  "fingertipRms4To7Mm": 1.3800811283506007,
+                  "fingertipRms10To25Mm": 1.0677198025600156,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.552613735198975,
+                  "meanAxisDeg": 4.031476974487305,
+                  "maxPositionMm": 18.540668487548828,
+                  "maxAxisDeg": 19.16977310180664,
+                  "jointVelocityRms7To10RadS": 0.6206344814724275,
+                  "fingertipRms7To10Mm": 1.537156084107411,
+                  "fingertipRms4To7Mm": 1.2236760704643368,
+                  "fingertipRms10To25Mm": 0.6185863721982796,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.964365005493164,
+                  "meanAxisDeg": 3.4231927394866943,
+                  "maxPositionMm": 27.49131202697754,
+                  "maxAxisDeg": 39.27558898925781,
+                  "jointVelocityRms7To10RadS": 0.8921957461076983,
+                  "fingertipRms7To10Mm": 2.275685647273685,
+                  "fingertipRms4To7Mm": 1.6982380919331292,
+                  "fingertipRms10To25Mm": 0.8905769555524138,
+                  "steps": 990
+                }
+              ]
+            },
+            "combined": {
+              "completed": 9,
+              "planned": 9,
+              "meanPositionMm": 5.036960124969482,
+              "meanAxisDeg": 3.3184103965759277,
+              "maxPositionMm": 22.267457962036133,
+              "maxAxisDeg": 26.745954513549805,
+              "jointVelocityRms7To10RadS": 0.6678410965728696,
+              "fingertipRms7To10Mm": 1.6575013361393485,
+              "fingertipRms4To7Mm": 1.3972550976096643,
+              "fingertipRms10To25Mm": 0.8957022582560145,
+              "steps": 8918,
+              "cases": [
+                {
+                  "clip": "001",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.832465171813965,
+                  "meanAxisDeg": 2.9076452255249023,
+                  "maxPositionMm": 14.456477165222168,
+                  "maxAxisDeg": 13.1243896484375,
+                  "jointVelocityRms7To10RadS": 0.6058458395052093,
+                  "fingertipRms7To10Mm": 1.4785273084086599,
+                  "fingertipRms4To7Mm": 1.3527735940770333,
+                  "fingertipRms10To25Mm": 0.8891900587056302,
+                  "steps": 970
+                },
+                {
+                  "clip": "002",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.166990280151367,
+                  "meanAxisDeg": 3.1220552921295166,
+                  "maxPositionMm": 11.693063735961914,
+                  "maxAxisDeg": 15.159543991088867,
+                  "jointVelocityRms7To10RadS": 0.6023969648156623,
+                  "fingertipRms7To10Mm": 1.474396979441645,
+                  "fingertipRms4To7Mm": 1.5014939417187994,
+                  "fingertipRms10To25Mm": 0.9612909301323679,
+                  "steps": 767
+                },
+                {
+                  "clip": "003",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.208979606628418,
+                  "meanAxisDeg": 2.8316378593444824,
+                  "maxPositionMm": 13.804880142211914,
+                  "maxAxisDeg": 14.361028671264648,
+                  "jointVelocityRms7To10RadS": 0.6326664272739076,
+                  "fingertipRms7To10Mm": 1.59752635996833,
+                  "fingertipRms4To7Mm": 1.2474000153022629,
+                  "fingertipRms10To25Mm": 0.8907089280200312,
+                  "steps": 1054
+                },
+                {
+                  "clip": "004",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.495375156402588,
+                  "meanAxisDeg": 3.575629711151123,
+                  "maxPositionMm": 11.13219928741455,
+                  "maxAxisDeg": 19.90585708618164,
+                  "jointVelocityRms7To10RadS": 0.6122256244144408,
+                  "fingertipRms7To10Mm": 1.5147100679056154,
+                  "fingertipRms4To7Mm": 1.196755767688606,
+                  "fingertipRms10To25Mm": 0.9530420597980519,
+                  "steps": 1192
+                },
+                {
+                  "clip": "005",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.905598163604736,
+                  "meanAxisDeg": 2.9777719974517822,
+                  "maxPositionMm": 16.854049682617188,
+                  "maxAxisDeg": 22.821617126464844,
+                  "jointVelocityRms7To10RadS": 0.5818373006463115,
+                  "fingertipRms7To10Mm": 1.431168519604665,
+                  "fingertipRms4To7Mm": 1.309739672293459,
+                  "fingertipRms10To25Mm": 0.9165905790521258,
+                  "steps": 960
+                },
+                {
+                  "clip": "006",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.808596134185791,
+                  "meanAxisDeg": 3.3260347843170166,
+                  "maxPositionMm": 12.499258041381836,
+                  "maxAxisDeg": 17.319250106811523,
+                  "jointVelocityRms7To10RadS": 0.6141659759193088,
+                  "fingertipRms7To10Mm": 1.5170196092711663,
+                  "fingertipRms4To7Mm": 1.5955630373974448,
+                  "fingertipRms10To25Mm": 0.8335021171703952,
+                  "steps": 973
+                },
+                {
+                  "clip": "007",
+                  "outcome": "completed",
+                  "meanPositionMm": 5.405446529388428,
+                  "meanAxisDeg": 3.1446359157562256,
+                  "maxPositionMm": 15.094303131103516,
+                  "maxAxisDeg": 16.474124908447266,
+                  "jointVelocityRms7To10RadS": 0.7788661256109035,
+                  "fingertipRms7To10Mm": 1.8815903639935987,
+                  "fingertipRms4To7Mm": 1.465606162593249,
+                  "fingertipRms10To25Mm": 1.0245174793638172,
+                  "steps": 1016
+                },
+                {
+                  "clip": "008",
+                  "outcome": "completed",
+                  "meanPositionMm": 6.709664821624756,
+                  "meanAxisDeg": 4.389198303222656,
+                  "maxPositionMm": 22.267457962036133,
+                  "maxAxisDeg": 26.745954513549805,
+                  "jointVelocityRms7To10RadS": 0.6196553783389943,
+                  "fingertipRms7To10Mm": 1.5600808168689122,
+                  "fingertipRms4To7Mm": 1.2407281537361323,
+                  "fingertipRms10To25Mm": 0.6451960920075859,
+                  "steps": 996
+                },
+                {
+                  "clip": "009",
+                  "outcome": "completed",
+                  "meanPositionMm": 4.960990905761719,
+                  "meanAxisDeg": 3.5054268836975098,
+                  "maxPositionMm": 14.335396766662598,
+                  "maxAxisDeg": 14.224899291992188,
+                  "jointVelocityRms7To10RadS": 0.8897356621473544,
+                  "fingertipRms7To10Mm": 2.2610624481917156,
+                  "fingertipRms4To7Mm": 1.657481905412618,
+                  "fingertipRms10To25Mm": 0.8970311217856879,
+                  "steps": 990
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "currentProgress": {
+      "criterion": "For the 5 ms comparison, both groups must finish 9/9 and the mean and maximum position and directed shaft errors in each group must be no higher than the published APPO numbers. This is an additional comparison, not a new task termination condition. APPO did not record a separate evaluation timestep.",
+      "protocol": "One 16,000-update training schedule. The EMA at each saved update is used for all cases. Optional secondary checks keep PyTorch CPU compilation enabled, in a separate process per checkpoint and timestep.",
+      "publishedAPPO": {
+        "nominal": {
+          "completed": 9,
+          "planned": 9,
+          "steps": 8918,
+          "meanPositionMm": 5.114964682336315,
+          "meanAxisDeg": 4.325724363434726,
+          "maxPositionMm": 24.7021671384573,
+          "maxAxisDeg": 29.955307491992077
+        },
+        "combined": {
+          "completed": 9,
+          "planned": 9,
+          "steps": 8918,
+          "meanPositionMm": 5.53289748782632,
+          "meanAxisDeg": 4.49255942798965,
+          "maxPositionMm": 25.543134659528732,
+          "maxAxisDeg": 30.59992025529037
+        }
+      },
+      "checkpoints": [
+        {
+          "iteration": 1000,
+          "seconds": 265.7293703556061,
+          "samples": 527872,
+          "checkpointSHA256": "a98bef7ef9346f369674fc458d5bfadb1322db139ae46473a09be05d15a48475",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 0,
+                "steps": 1533,
+                "meanPositionMm": 7.803521633148193,
+                "maxPositionMm": 52.3259391784668,
+                "meanAxisDeg": 12.472574234008789,
+                "maxAxisDeg": 67.77400207519531,
+                "jointVelocityRms7To10RadS": 0.11750055240683675
+              },
+              "combined": {
+                "completed": 0,
+                "steps": 1486,
+                "meanPositionMm": 10.293509483337402,
+                "maxPositionMm": 50.00681686401367,
+                "meanAxisDeg": 10.899675369262695,
+                "maxAxisDeg": 65.29265594482422,
+                "jointVelocityRms7To10RadS": 0.19829302974860694
+              }
+            }
+          }
+        },
+        {
+          "iteration": 2000,
+          "seconds": 290.17071557044983,
+          "samples": 1039872,
+          "checkpointSHA256": "a34292cc09fb9fdef40903a2a442dd94599496b9b78ef09640d44a554943d875",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 5,
+                "steps": 6254,
+                "meanPositionMm": 8.321465492248535,
+                "maxPositionMm": 53.825477600097656,
+                "meanAxisDeg": 8.4049711227417,
+                "maxAxisDeg": 66.76079559326172,
+                "jointVelocityRms7To10RadS": 1.0420897294501195
+              },
+              "combined": {
+                "completed": 3,
+                "steps": 5109,
+                "meanPositionMm": 9.817795753479004,
+                "maxPositionMm": 55.326045989990234,
+                "meanAxisDeg": 9.281132698059082,
+                "maxAxisDeg": 64.74793243408203,
+                "jointVelocityRms7To10RadS": 1.0793350369762826
+              }
+            }
+          }
+        },
+        {
+          "iteration": 3000,
+          "seconds": 313.979412317276,
+          "samples": 1551872,
+          "checkpointSHA256": "1578e25a1db58ae02cc285ee983346388f5d113155cb654c2cffff423e707c1c",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 7,
+                "steps": 7510,
+                "meanPositionMm": 7.575448036193848,
+                "maxPositionMm": 34.78252410888672,
+                "meanAxisDeg": 6.1303534507751465,
+                "maxAxisDeg": 64.40155029296875,
+                "jointVelocityRms7To10RadS": 0.7882530544367518
+              },
+              "combined": {
+                "completed": 8,
+                "steps": 8061,
+                "meanPositionMm": 8.357946395874023,
+                "maxPositionMm": 31.34027862548828,
+                "meanAxisDeg": 6.385538578033447,
+                "maxAxisDeg": 60.23810958862305,
+                "jointVelocityRms7To10RadS": 0.8934953063360128
+              }
+            }
+          }
+        },
+        {
+          "iteration": 4000,
+          "seconds": 339.57499742507935,
+          "samples": 2063872,
+          "checkpointSHA256": "ddc3175d026d80951092256811806d463e233d2e96b049630aa20c55d4d09d63",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 7,
+                "steps": 7915,
+                "meanPositionMm": 7.199277877807617,
+                "maxPositionMm": 45.00469207763672,
+                "meanAxisDeg": 6.118213176727295,
+                "maxAxisDeg": 63.35029220581055,
+                "jointVelocityRms7To10RadS": 0.7485784513655723
+              },
+              "combined": {
+                "completed": 6,
+                "steps": 7364,
+                "meanPositionMm": 7.498474597930908,
+                "maxPositionMm": 55.72823715209961,
+                "meanAxisDeg": 6.350444793701172,
+                "maxAxisDeg": 65.2719497680664,
+                "jointVelocityRms7To10RadS": 0.7181578293986952
+              }
+            }
+          }
+        },
+        {
+          "iteration": 5000,
+          "seconds": 365.39666652679443,
+          "samples": 2575872,
+          "checkpointSHA256": "f1068da50f4c3a216ec4a376a039d1cc845ad07a10ce46b0afc95087451f8096",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 8,
+                "steps": 8465,
+                "meanPositionMm": 7.160370826721191,
+                "maxPositionMm": 43.794857025146484,
+                "meanAxisDeg": 5.747471809387207,
+                "maxAxisDeg": 65.56051635742188,
+                "jointVelocityRms7To10RadS": 0.6674964140582903
+              },
+              "combined": {
+                "completed": 7,
+                "steps": 7849,
+                "meanPositionMm": 7.446979522705078,
+                "maxPositionMm": 51.34022521972656,
+                "meanAxisDeg": 5.5793633460998535,
+                "maxAxisDeg": 59.19525146484375,
+                "jointVelocityRms7To10RadS": 0.621533364527452
+              }
+            }
+          }
+        },
+        {
+          "iteration": 6000,
+          "seconds": 390.8960416316986,
+          "samples": 3087872,
+          "checkpointSHA256": "a9a3ef7581f08d7abd49b9c2787875f8bc7843bd34a8dd3a8aa855ec7717310c",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 8,
+                "steps": 8357,
+                "meanPositionMm": 6.543019771575928,
+                "maxPositionMm": 57.20125198364258,
+                "meanAxisDeg": 4.9550628662109375,
+                "maxAxisDeg": 53.608238220214844,
+                "jointVelocityRms7To10RadS": 0.6863223686422005
+              },
+              "combined": {
+                "completed": 8,
+                "steps": 8355,
+                "meanPositionMm": 6.603640079498291,
+                "maxPositionMm": 55.795074462890625,
+                "meanAxisDeg": 4.799396991729736,
+                "maxAxisDeg": 56.16983413696289,
+                "jointVelocityRms7To10RadS": 0.6765000847779268
+              }
+            }
+          }
+        },
+        {
+          "iteration": 7000,
+          "seconds": 416.16310954093933,
+          "samples": 3599872,
+          "checkpointSHA256": "0c852f76c7c4ec5fdf3beabb3aae48caa9d80f6d0bff00bfe11559ae16084d27",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.943860054016113,
+                "maxPositionMm": 25.6081600189209,
+                "meanAxisDeg": 4.591713905334473,
+                "maxAxisDeg": 28.217138290405273,
+                "jointVelocityRms7To10RadS": 0.6257479077676394
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 6.1598615646362305,
+                "maxPositionMm": 24.891300201416016,
+                "meanAxisDeg": 4.543004512786865,
+                "maxAxisDeg": 27.81724739074707,
+                "jointVelocityRms7To10RadS": 0.617345729672024
+              }
+            }
+          }
+        },
+        {
+          "iteration": 8000,
+          "seconds": 441.51062846183777,
+          "samples": 4111872,
+          "checkpointSHA256": "363a573dfbc8b60f0aa749d849eac29ee0ce074f18811118b923b1d1b52c8fce",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.867706298828125,
+                "maxPositionMm": 25.635156631469727,
+                "meanAxisDeg": 3.9790351390838623,
+                "maxAxisDeg": 28.812435150146484,
+                "jointVelocityRms7To10RadS": 0.5966656643604497,
+                "fingertipRms7To10Mm": 1.4570993093765765
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.751707553863525,
+                "maxPositionMm": 20.353822708129883,
+                "meanAxisDeg": 3.954789400100708,
+                "maxAxisDeg": 27.847997665405273,
+                "jointVelocityRms7To10RadS": 0.5618142832335347,
+                "fingertipRms7To10Mm": 1.3422601512177406
+              }
+            }
+          }
+        },
+        {
+          "iteration": 9000,
+          "seconds": 466.59193444252014,
+          "samples": 4623872,
+          "checkpointSHA256": "be39ca25e0dd584dc62f750220b0494bb49fa1378b9dfca1b543e4da734e5916",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.5180487632751465,
+                "maxPositionMm": 18.857820510864258,
+                "meanAxisDeg": 3.8223519325256348,
+                "maxAxisDeg": 31.724594116210938,
+                "jointVelocityRms7To10RadS": 0.5603020209490613
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.6260294914245605,
+                "maxPositionMm": 20.061641693115234,
+                "meanAxisDeg": 3.897719621658325,
+                "maxAxisDeg": 27.7884578704834,
+                "jointVelocityRms7To10RadS": 0.5754783962381541
+              }
+            }
+          }
+        },
+        {
+          "iteration": 10000,
+          "seconds": 491.50292563438416,
+          "samples": 5135872,
+          "checkpointSHA256": "ac42fa7e4d256dc5cc0ce4d8ebd0697e8dcc2b3842d279a8de83b1a9e3b4a7c7",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.115241527557373,
+                "maxPositionMm": 17.33766746520996,
+                "meanAxisDeg": 3.4543776512145996,
+                "maxAxisDeg": 29.296709060668945,
+                "jointVelocityRms7To10RadS": 0.5941227451589824,
+                "fingertipRms7To10Mm": 1.4770642327095767
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.092521667480469,
+                "maxPositionMm": 19.27963638305664,
+                "meanAxisDeg": 3.4607999324798584,
+                "maxAxisDeg": 29.343374252319336,
+                "jointVelocityRms7To10RadS": 0.5957041203946266,
+                "fingertipRms7To10Mm": 1.4777794039523304
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.415324687957764,
+                "maxPositionMm": 17.957414627075195,
+                "meanAxisDeg": 3.424082040786743,
+                "maxAxisDeg": 26.25928497314453,
+                "jointVelocityRms7To10RadS": 0.7251057411048653,
+                "fingertipRms7To10Mm": 1.6739457050500797
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.277712821960449,
+                "maxPositionMm": 20.360977172851562,
+                "meanAxisDeg": 3.494011640548706,
+                "maxAxisDeg": 27.09941864013672,
+                "jointVelocityRms7To10RadS": 0.7291511478167272,
+                "fingertipRms7To10Mm": 1.6822371176913489
+              }
+            }
+          }
+        },
+        {
+          "iteration": 11000,
+          "seconds": 516.5874171257019,
+          "samples": 5647872,
+          "checkpointSHA256": "d75017eee5f06f9a22c2659106951636a8fa1e883a8150fb6813cedde0a6a957",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.981472969055176,
+                "maxPositionMm": 20.647687911987305,
+                "meanAxisDeg": 3.5200393199920654,
+                "maxAxisDeg": 24.337263107299805,
+                "jointVelocityRms7To10RadS": 0.602898278936934,
+                "fingertipRms7To10Mm": 1.5241325594187263
+              },
+              "combined": {
+                "completed": 8,
+                "steps": 8124,
+                "meanPositionMm": 5.309961318969727,
+                "maxPositionMm": 18.365234375,
+                "meanAxisDeg": 3.6493942737579346,
+                "maxAxisDeg": 62.75466537475586,
+                "jointVelocityRms7To10RadS": 0.5805759763365607,
+                "fingertipRms7To10Mm": 1.471941840013979
+              }
+            }
+          }
+        },
+        {
+          "iteration": 12000,
+          "seconds": 541.4813525676727,
+          "samples": 6159872,
+          "checkpointSHA256": "f05913b0eac6e2e94c575fb0cf0c62041cb705f263be0b4566860f501fc9b685",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.166467666625977,
+                "maxPositionMm": 25.504541397094727,
+                "meanAxisDeg": 3.4327549934387207,
+                "maxAxisDeg": 34.424407958984375,
+                "jointVelocityRms7To10RadS": 0.5711566411004306,
+                "fingertipRms7To10Mm": 1.4723855530794827
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.314935207366943,
+                "maxPositionMm": 18.767202377319336,
+                "meanAxisDeg": 3.448883056640625,
+                "maxAxisDeg": 23.370758056640625,
+                "jointVelocityRms7To10RadS": 0.5791530520681957,
+                "fingertipRms7To10Mm": 1.4820396615026987
+              }
+            }
+          }
+        },
+        {
+          "iteration": 13000,
+          "seconds": 566.5850806236267,
+          "samples": 6671872,
+          "checkpointSHA256": "d1396a7d44f148f7e87957bc757f2a1e63e82be0fdeadc7d1e9841f620426531",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": true,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.99096155166626,
+                "maxPositionMm": 21.67512321472168,
+                "meanAxisDeg": 3.3752799034118652,
+                "maxAxisDeg": 26.286209106445312,
+                "jointVelocityRms7To10RadS": 0.5584914573183276,
+                "fingertipRms7To10Mm": 1.4486295814777117
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.039277076721191,
+                "maxPositionMm": 25.260093688964844,
+                "meanAxisDeg": 3.3818507194519043,
+                "maxAxisDeg": 30.117441177368164,
+                "jointVelocityRms7To10RadS": 0.5466908944684746,
+                "fingertipRms7To10Mm": 1.4112470803501906
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.904386043548584,
+                "maxPositionMm": 28.587661743164062,
+                "meanAxisDeg": 3.283790111541748,
+                "maxAxisDeg": 34.293190002441406,
+                "jointVelocityRms7To10RadS": 0.6997340669574142,
+                "fingertipRms7To10Mm": 1.6818546579129954
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.939733982086182,
+                "maxPositionMm": 23.60468101501465,
+                "meanAxisDeg": 3.248422622680664,
+                "maxAxisDeg": 25.35135269165039,
+                "jointVelocityRms7To10RadS": 0.6905364557985374,
+                "fingertipRms7To10Mm": 1.6398726344538845
+              }
+            }
+          },
+          "cpuCompilationEnabled": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.818163891812565,
+                "maxPositionMm": 18.397361040115356,
+                "meanAxisDeg": 3.401289763560052,
+                "maxAxisDeg": 20.84625131861396
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.0274606604712275,
+                "maxPositionMm": 18.045293167233467,
+                "meanAxisDeg": 3.408675650055978,
+                "maxAxisDeg": 20.889728887775675
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.998559222972838,
+                "maxPositionMm": 20.93498408794403,
+                "meanAxisDeg": 3.2984654570388376,
+                "maxAxisDeg": 23.390725595780903
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.090997025695538,
+                "maxPositionMm": 23.35377223789692,
+                "meanAxisDeg": 3.329117296609754,
+                "maxAxisDeg": 26.480745864976985
+              }
+            }
+          }
+        },
+        {
+          "iteration": 14000,
+          "seconds": 591.3832108974457,
+          "samples": 7183872,
+          "checkpointSHA256": "cc1a3a1f0b12ca8f435c191e0531060fb0a9f675ed45055ceefb462af0744eb5",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": true,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.623199939727783,
+                "maxPositionMm": 17.282249450683594,
+                "meanAxisDeg": 3.4620320796966553,
+                "maxAxisDeg": 23.50638771057129,
+                "jointVelocityRms7To10RadS": 0.5250566456915116,
+                "fingertipRms7To10Mm": 1.3475376194424091
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.815968990325928,
+                "maxPositionMm": 17.000652313232422,
+                "meanAxisDeg": 3.4653820991516113,
+                "maxAxisDeg": 23.962779998779297,
+                "jointVelocityRms7To10RadS": 0.5129106003675751,
+                "fingertipRms7To10Mm": 1.3255276416393538
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.562955379486084,
+                "maxPositionMm": 18.986541748046875,
+                "meanAxisDeg": 3.369237184524536,
+                "maxAxisDeg": 23.347261428833008,
+                "jointVelocityRms7To10RadS": 0.6569435810057463,
+                "fingertipRms7To10Mm": 1.5979956870660743
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.85829496383667,
+                "maxPositionMm": 18.494327545166016,
+                "meanAxisDeg": 3.400282859802246,
+                "maxAxisDeg": 22.010643005371094,
+                "jointVelocityRms7To10RadS": 0.6647854194977634,
+                "fingertipRms7To10Mm": 1.606262628753307
+              }
+            }
+          },
+          "cpuCompilationEnabled": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.58305801362742,
+                "maxPositionMm": 16.31423458456993,
+                "meanAxisDeg": 3.42770217261663,
+                "maxAxisDeg": 22.947535111106287
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.8434420659413036,
+                "maxPositionMm": 18.197717145085335,
+                "meanAxisDeg": 3.5100355125375193,
+                "maxAxisDeg": 23.08864681935875
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.523939894447927,
+                "maxPositionMm": 19.857997074723244,
+                "meanAxisDeg": 3.425291850930913,
+                "maxAxisDeg": 23.638489000375824
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.728333740037211,
+                "maxPositionMm": 18.885282799601555,
+                "meanAxisDeg": 3.415900566428517,
+                "maxAxisDeg": 25.79359980616973
+              }
+            }
+          }
+        },
+        {
+          "iteration": 15000,
+          "seconds": 616.5917391777039,
+          "samples": 7695872,
+          "checkpointSHA256": "f7742cd21faeafc800b9bc557a1b4d79a79228e8cad374416ecbd1e4b090ae0f",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.714168071746826,
+                "maxPositionMm": 18.254316329956055,
+                "meanAxisDeg": 3.466498613357544,
+                "maxAxisDeg": 33.580101013183594,
+                "jointVelocityRms7To10RadS": 0.5329808342335122,
+                "fingertipRms7To10Mm": 1.4355760329875804
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.902562618255615,
+                "maxPositionMm": 20.800125122070312,
+                "meanAxisDeg": 3.5034072399139404,
+                "maxAxisDeg": 40.96550750732422,
+                "jointVelocityRms7To10RadS": 0.5099811812122615,
+                "fingertipRms7To10Mm": 1.3545632518774646
+              }
+            }
+          }
+        },
+        {
+          "iteration": 16000,
+          "seconds": 641.8059692382812,
+          "samples": 8207872,
+          "checkpointSHA256": "8dfc0edbfcb3c0a334dbcd1f17f4ffbfc36302d339ce0af4ecc1c99eb8f4ac86",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.812051296234131,
+                "maxPositionMm": 26.503986358642578,
+                "meanAxisDeg": 3.3169493675231934,
+                "maxAxisDeg": 31.22072410583496,
+                "jointVelocityRms7To10RadS": 0.5671418083321317,
+                "fingertipRms7To10Mm": 1.4981301859380565
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.019012451171875,
+                "maxPositionMm": 23.452619552612305,
+                "meanAxisDeg": 3.3418736457824707,
+                "maxAxisDeg": 28.945384979248047,
+                "jointVelocityRms7To10RadS": 0.5680955040107643,
+                "fingertipRms7To10Mm": 1.5068636758883194
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.685830593109131,
+                "maxPositionMm": 27.49131202697754,
+                "meanAxisDeg": 3.2238759994506836,
+                "maxAxisDeg": 39.27558898925781,
+                "jointVelocityRms7To10RadS": 0.6625833990466511,
+                "fingertipRms7To10Mm": 1.6360716831614457
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.036960124969482,
+                "maxPositionMm": 22.267457962036133,
+                "meanAxisDeg": 3.3184103965759277,
+                "maxAxisDeg": 26.745954513549805,
+                "jointVelocityRms7To10RadS": 0.6678410965728696,
+                "fingertipRms7To10Mm": 1.6575013361393485
+              }
+            }
+          },
+          "cpuCompilationEnabled": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.76379132672391,
+                "maxPositionMm": 21.04661799967289,
+                "meanAxisDeg": 3.3193485721267155,
+                "maxAxisDeg": 28.335167837844836
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.066284411450276,
+                "maxPositionMm": 16.062067821621895,
+                "meanAxisDeg": 3.2866859597090965,
+                "maxAxisDeg": 21.841080324057366
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.738456593887518,
+                "maxPositionMm": 19.558768719434738,
+                "meanAxisDeg": 3.2272718287114985,
+                "maxAxisDeg": 26.586753815990168
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.970591916365549,
+                "maxPositionMm": 24.314943701028824,
+                "meanAxisDeg": 3.2567033433541925,
+                "maxAxisDeg": 27.757325296325295
+              }
+            }
+          }
+        }
+      ]
+    },
+    "fiveSwitches": {
+      "envs": 512,
+      "seed": 1,
+      "samples": 8207872,
+      "iterations": 16000,
+      "seconds": 648.417886018753,
+      "peakMiB": 3743,
+      "checkpointSHA256": "95b569efbd4bf2b308693f4acc3011afa5b04d2705bf0ea2d4ff45a64b67f83b",
+      "lastStep": 16000,
+      "nonfiniteActor": 0.0,
+      "steadyStepsPerSecond": 18535.96129488089,
+      "UTD": 1.0,
+      "wmWindow": 3,
+      "horizon": 16,
+      "first100Seconds": 209.0124695301056,
+      "wmInputs": 507,
+      "groups": {
+        "5ms": {
+          "nominal": {
+            "completed": 9,
+            "planned": 9,
+            "meanPositionMm": 4.292497634887695,
+            "meanAxisDeg": 2.9987285137176514,
+            "maxPositionMm": 38.32804489135742,
+            "maxAxisDeg": 59.612491607666016,
+            "jointVelocityRms7To10RadS": 0.5470761763262002,
+            "fingertipRms7To10Mm": 1.3994557169087753,
+            "fingertipRms4To7Mm": 1.258801772201803,
+            "fingertipRms10To25Mm": 0.9151321069284056,
+            "steps": 8918,
+            "cases": [
+              {
+                "clip": "001",
+                "outcome": "completed",
+                "meanPositionMm": 4.16387414932251,
+                "meanAxisDeg": 2.6678857803344727,
+                "maxPositionMm": 12.631346702575684,
+                "maxAxisDeg": 10.752828598022461,
+                "jointVelocityRms7To10RadS": 0.5111190337303326,
+                "fingertipRms7To10Mm": 1.3176023490394528,
+                "fingertipRms4To7Mm": 1.254210910081932,
+                "fingertipRms10To25Mm": 0.9032408670255871,
+                "steps": 970
+              },
+              {
+                "clip": "002",
+                "outcome": "completed",
+                "meanPositionMm": 4.101850986480713,
+                "meanAxisDeg": 2.9579217433929443,
+                "maxPositionMm": 10.905932426452637,
+                "maxAxisDeg": 15.209741592407227,
+                "jointVelocityRms7To10RadS": 0.5093477317723707,
+                "fingertipRms7To10Mm": 1.3150499488813747,
+                "fingertipRms4To7Mm": 1.3133799702588342,
+                "fingertipRms10To25Mm": 0.8623048652415801,
+                "steps": 767
+              },
+              {
+                "clip": "003",
+                "outcome": "completed",
+                "meanPositionMm": 3.5859620571136475,
+                "meanAxisDeg": 2.6574368476867676,
+                "maxPositionMm": 10.603775024414062,
+                "maxAxisDeg": 10.418618202209473,
+                "jointVelocityRms7To10RadS": 0.5066734613144424,
+                "fingertipRms7To10Mm": 1.2856409660869017,
+                "fingertipRms4To7Mm": 1.0431869446022155,
+                "fingertipRms10To25Mm": 0.7642130576574062,
+                "steps": 1054
+              },
+              {
+                "clip": "004",
+                "outcome": "completed",
+                "meanPositionMm": 3.783097982406616,
+                "meanAxisDeg": 2.5120887756347656,
+                "maxPositionMm": 9.997934341430664,
+                "maxAxisDeg": 19.94071388244629,
+                "jointVelocityRms7To10RadS": 0.4794325122125158,
+                "fingertipRms7To10Mm": 1.240847485907083,
+                "fingertipRms4To7Mm": 1.0854806512390471,
+                "fingertipRms10To25Mm": 0.969196782916543,
+                "steps": 1192
+              },
+              {
+                "clip": "005",
+                "outcome": "completed",
+                "meanPositionMm": 4.277629852294922,
+                "meanAxisDeg": 2.8574323654174805,
+                "maxPositionMm": 15.893712997436523,
+                "maxAxisDeg": 19.38320541381836,
+                "jointVelocityRms7To10RadS": 0.5313780191155084,
+                "fingertipRms7To10Mm": 1.3927951486600898,
+                "fingertipRms4To7Mm": 1.1933019154656561,
+                "fingertipRms10To25Mm": 0.8548831604480781,
+                "steps": 960
+              },
+              {
+                "clip": "006",
+                "outcome": "completed",
+                "meanPositionMm": 4.5705342292785645,
+                "meanAxisDeg": 2.7637665271759033,
+                "maxPositionMm": 11.923880577087402,
+                "maxAxisDeg": 15.226147651672363,
+                "jointVelocityRms7To10RadS": 0.5436499091513335,
+                "fingertipRms7To10Mm": 1.4312648978349753,
+                "fingertipRms4To7Mm": 1.506740065243662,
+                "fingertipRms10To25Mm": 0.9860452620895889,
+                "steps": 973
+              },
+              {
+                "clip": "007",
+                "outcome": "completed",
+                "meanPositionMm": 4.412895679473877,
+                "meanAxisDeg": 3.499695062637329,
+                "maxPositionMm": 13.412773132324219,
+                "maxAxisDeg": 21.38738441467285,
+                "jointVelocityRms7To10RadS": 0.5693625691200123,
+                "fingertipRms7To10Mm": 1.5973053401557065,
+                "fingertipRms4To7Mm": 1.4954927213309939,
+                "fingertipRms10To25Mm": 0.8818826539040518,
+                "steps": 1016
+              },
+              {
+                "clip": "008",
+                "outcome": "completed",
+                "meanPositionMm": 4.3426361083984375,
+                "meanAxisDeg": 3.2306575775146484,
+                "maxPositionMm": 16.019073486328125,
+                "maxAxisDeg": 12.567023277282715,
+                "jointVelocityRms7To10RadS": 0.7041255781794102,
+                "fingertipRms7To10Mm": 1.5181186015288983,
+                "fingertipRms4To7Mm": 1.1172248846641086,
+                "fingertipRms10To25Mm": 0.7901860987936511,
+                "steps": 996
+              },
+              {
+                "clip": "009",
+                "outcome": "completed",
+                "meanPositionMm": 5.498926162719727,
+                "meanAxisDeg": 3.9242758750915527,
+                "maxPositionMm": 38.32804489135742,
+                "maxAxisDeg": 59.612491607666016,
+                "jointVelocityRms7To10RadS": 0.541523224849701,
+                "fingertipRms7To10Mm": 1.468409521194945,
+                "fingertipRms4To7Mm": 1.2868559181373853,
+                "fingertipRms10To25Mm": 1.1511541587842482,
+                "steps": 990
+              }
+            ]
+          },
+          "combined": {
+            "completed": 9,
+            "planned": 9,
+            "meanPositionMm": 4.784814357757568,
+            "meanAxisDeg": 3.016037940979004,
+            "maxPositionMm": 22.31543731689453,
+            "maxAxisDeg": 22.36762237548828,
+            "jointVelocityRms7To10RadS": 0.5450231125057496,
+            "fingertipRms7To10Mm": 1.3963376528778877,
+            "fingertipRms4To7Mm": 1.2714587814520164,
+            "fingertipRms10To25Mm": 0.9105773146963195,
+            "steps": 8918,
+            "cases": [
+              {
+                "clip": "001",
+                "outcome": "completed",
+                "meanPositionMm": 4.838792324066162,
+                "meanAxisDeg": 2.751955270767212,
+                "maxPositionMm": 14.066234588623047,
+                "maxAxisDeg": 10.548015594482422,
+                "jointVelocityRms7To10RadS": 0.5074122273009053,
+                "fingertipRms7To10Mm": 1.3303867102891191,
+                "fingertipRms4To7Mm": 1.2606724206166624,
+                "fingertipRms10To25Mm": 0.8857659690025937,
+                "steps": 970
+              },
+              {
+                "clip": "002",
+                "outcome": "completed",
+                "meanPositionMm": 4.6450395584106445,
+                "meanAxisDeg": 3.059229850769043,
+                "maxPositionMm": 10.612546920776367,
+                "maxAxisDeg": 15.6232271194458,
+                "jointVelocityRms7To10RadS": 0.48729516948655094,
+                "fingertipRms7To10Mm": 1.2619141069223716,
+                "fingertipRms4To7Mm": 1.2856343008381603,
+                "fingertipRms10To25Mm": 0.8603758241572306,
+                "steps": 767
+              },
+              {
+                "clip": "003",
+                "outcome": "completed",
+                "meanPositionMm": 4.097325325012207,
+                "meanAxisDeg": 2.5617339611053467,
+                "maxPositionMm": 10.300374031066895,
+                "maxAxisDeg": 11.107447624206543,
+                "jointVelocityRms7To10RadS": 0.48844632040416547,
+                "fingertipRms7To10Mm": 1.2458934783600666,
+                "fingertipRms4To7Mm": 1.024343163211044,
+                "fingertipRms10To25Mm": 0.817995430986185,
+                "steps": 1054
+              },
+              {
+                "clip": "004",
+                "outcome": "completed",
+                "meanPositionMm": 4.1389479637146,
+                "meanAxisDeg": 2.5488431453704834,
+                "maxPositionMm": 10.479147911071777,
+                "maxAxisDeg": 16.64643669128418,
+                "jointVelocityRms7To10RadS": 0.4812938221072429,
+                "fingertipRms7To10Mm": 1.2315583739336002,
+                "fingertipRms4To7Mm": 1.0937720726638094,
+                "fingertipRms10To25Mm": 0.9718145173977611,
+                "steps": 1192
+              },
+              {
+                "clip": "005",
+                "outcome": "completed",
+                "meanPositionMm": 4.6006598472595215,
+                "meanAxisDeg": 2.8950283527374268,
+                "maxPositionMm": 17.00170135498047,
+                "maxAxisDeg": 21.194238662719727,
+                "jointVelocityRms7To10RadS": 0.5461590851126847,
+                "fingertipRms7To10Mm": 1.4607586593972797,
+                "fingertipRms4To7Mm": 1.1832077259888736,
+                "fingertipRms10To25Mm": 0.8117886195387104,
+                "steps": 960
+              },
+              {
+                "clip": "006",
+                "outcome": "completed",
+                "meanPositionMm": 5.652585506439209,
+                "meanAxisDeg": 2.857698440551758,
+                "maxPositionMm": 13.580540657043457,
+                "maxAxisDeg": 16.203947067260742,
+                "jointVelocityRms7To10RadS": 0.5373383148080091,
+                "fingertipRms7To10Mm": 1.426197131393623,
+                "fingertipRms4To7Mm": 1.436935527997408,
+                "fingertipRms10To25Mm": 0.9976332324920887,
+                "steps": 973
+              },
+              {
+                "clip": "007",
+                "outcome": "completed",
+                "meanPositionMm": 4.5424089431762695,
+                "meanAxisDeg": 3.404940366744995,
+                "maxPositionMm": 13.696491241455078,
+                "maxAxisDeg": 22.36762237548828,
+                "jointVelocityRms7To10RadS": 0.5547217710657497,
+                "fingertipRms7To10Mm": 1.5441874138065217,
+                "fingertipRms4To7Mm": 1.5066290374626417,
+                "fingertipRms10To25Mm": 0.883373885249523,
+                "steps": 1016
+              },
+              {
+                "clip": "008",
+                "outcome": "completed",
+                "meanPositionMm": 4.754490375518799,
+                "meanAxisDeg": 3.40333890914917,
+                "maxPositionMm": 18.266263961791992,
+                "maxAxisDeg": 20.084651947021484,
+                "jointVelocityRms7To10RadS": 0.7081837450995773,
+                "fingertipRms7To10Mm": 1.5161444675431461,
+                "fingertipRms4To7Mm": 1.1457477631177981,
+                "fingertipRms10To25Mm": 0.8566820276201068,
+                "steps": 996
+              },
+              {
+                "clip": "009",
+                "outcome": "completed",
+                "meanPositionMm": 5.954780101776123,
+                "meanAxisDeg": 3.7717177867889404,
+                "maxPositionMm": 22.31543731689453,
+                "maxAxisDeg": 15.975091934204102,
+                "jointVelocityRms7To10RadS": 0.559749352039978,
+                "fingertipRms7To10Mm": 1.5128929318174618,
+                "fingertipRms4To7Mm": 1.4594941304120455,
+                "fingertipRms10To25Mm": 1.0587349437906224,
+                "steps": 990
+              }
+            ]
+          }
+        },
+        "10ms": {
+          "nominal": {
+            "completed": 9,
+            "planned": 9,
+            "meanPositionMm": 4.209705352783203,
+            "meanAxisDeg": 2.9519567489624023,
+            "maxPositionMm": 19.951683044433594,
+            "maxAxisDeg": 22.384979248046875,
+            "jointVelocityRms7To10RadS": 0.6901189432177371,
+            "fingertipRms7To10Mm": 1.632050883061518,
+            "fingertipRms4To7Mm": 1.333526204020766,
+            "fingertipRms10To25Mm": 1.0637450218283897,
+            "steps": 8918,
+            "cases": [
+              {
+                "clip": "001",
+                "outcome": "completed",
+                "meanPositionMm": 4.054233074188232,
+                "meanAxisDeg": 2.7751622200012207,
+                "maxPositionMm": 12.220434188842773,
+                "maxAxisDeg": 14.081347465515137,
+                "jointVelocityRms7To10RadS": 0.6249832053322173,
+                "fingertipRms7To10Mm": 1.5366777564687315,
+                "fingertipRms4To7Mm": 1.2985536950484031,
+                "fingertipRms10To25Mm": 1.0874645888420034,
+                "steps": 970
+              },
+              {
+                "clip": "002",
+                "outcome": "completed",
+                "meanPositionMm": 4.445035457611084,
+                "meanAxisDeg": 3.1418495178222656,
+                "maxPositionMm": 14.223587989807129,
+                "maxAxisDeg": 16.372941970825195,
+                "jointVelocityRms7To10RadS": 0.5983057211643618,
+                "fingertipRms7To10Mm": 1.4207435940342423,
+                "fingertipRms4To7Mm": 1.2822027545540158,
+                "fingertipRms10To25Mm": 0.9971204215719988,
+                "steps": 767
+              },
+              {
+                "clip": "003",
+                "outcome": "completed",
+                "meanPositionMm": 3.5035555362701416,
+                "meanAxisDeg": 2.711198568344116,
+                "maxPositionMm": 12.641190528869629,
+                "maxAxisDeg": 12.496606826782227,
+                "jointVelocityRms7To10RadS": 0.5714168538470794,
+                "fingertipRms7To10Mm": 1.3432260836872627,
+                "fingertipRms4To7Mm": 1.083876945749772,
+                "fingertipRms10To25Mm": 0.919992138468262,
+                "steps": 1054
+              },
+              {
+                "clip": "004",
+                "outcome": "completed",
+                "meanPositionMm": 3.6266353130340576,
+                "meanAxisDeg": 2.4709701538085938,
+                "maxPositionMm": 10.374565124511719,
+                "maxAxisDeg": 18.42173194885254,
+                "jointVelocityRms7To10RadS": 0.561876495089417,
+                "fingertipRms7To10Mm": 1.3735935676526947,
+                "fingertipRms4To7Mm": 1.148166366261767,
+                "fingertipRms10To25Mm": 1.0527993943565694,
+                "steps": 1192
+              },
+              {
+                "clip": "005",
+                "outcome": "completed",
+                "meanPositionMm": 4.120736598968506,
+                "meanAxisDeg": 2.6159660816192627,
+                "maxPositionMm": 14.621902465820312,
+                "maxAxisDeg": 11.35969352722168,
+                "jointVelocityRms7To10RadS": 0.6748465290790658,
+                "fingertipRms7To10Mm": 1.664208107006071,
+                "fingertipRms4To7Mm": 1.2447761577992726,
+                "fingertipRms10To25Mm": 1.1376828197217252,
+                "steps": 960
+              },
+              {
+                "clip": "006",
+                "outcome": "completed",
+                "meanPositionMm": 3.7947843074798584,
+                "meanAxisDeg": 2.62612247467041,
+                "maxPositionMm": 10.531889915466309,
+                "maxAxisDeg": 15.39027214050293,
+                "jointVelocityRms7To10RadS": 0.6478378314422503,
+                "fingertipRms7To10Mm": 1.5939180707607443,
+                "fingertipRms4To7Mm": 1.5229027558317452,
+                "fingertipRms10To25Mm": 1.094922560082368,
+                "steps": 973
+              },
+              {
+                "clip": "007",
+                "outcome": "completed",
+                "meanPositionMm": 4.476711750030518,
+                "meanAxisDeg": 3.166599750518799,
+                "maxPositionMm": 14.337101936340332,
+                "maxAxisDeg": 22.384979248046875,
+                "jointVelocityRms7To10RadS": 0.7050032656204225,
+                "fingertipRms7To10Mm": 1.7700874083697133,
+                "fingertipRms4To7Mm": 1.5474059236420203,
+                "fingertipRms10To25Mm": 1.072827835822119,
+                "steps": 1016
+              },
+              {
+                "clip": "008",
+                "outcome": "completed",
+                "meanPositionMm": 4.608025074005127,
+                "meanAxisDeg": 3.7966573238372803,
+                "maxPositionMm": 19.951683044433594,
+                "maxAxisDeg": 21.621326446533203,
+                "jointVelocityRms7To10RadS": 0.9758592664982935,
+                "fingertipRms7To10Mm": 1.9416172774917821,
+                "fingertipRms4To7Mm": 1.2303326824477465,
+                "fingertipRms10To25Mm": 0.9923508770291475,
+                "steps": 996
+              },
+              {
+                "clip": "009",
+                "outcome": "completed",
+                "meanPositionMm": 5.452871322631836,
+                "meanAxisDeg": 3.389458179473877,
+                "maxPositionMm": 12.217598915100098,
+                "maxAxisDeg": 13.396772384643555,
+                "jointVelocityRms7To10RadS": 0.7616886449697202,
+                "fingertipRms7To10Mm": 1.9320616767917667,
+                "fingertipRms4To7Mm": 1.5789031229948873,
+                "fingertipRms10To25Mm": 1.1929862415077541,
+                "steps": 990
+              }
+            ]
+          },
+          "combined": {
+            "completed": 9,
+            "planned": 9,
+            "meanPositionMm": 4.656238555908203,
+            "meanAxisDeg": 2.90157413482666,
+            "maxPositionMm": 19.569923400878906,
+            "maxAxisDeg": 22.124378204345703,
+            "jointVelocityRms7To10RadS": 0.6659883065916584,
+            "fingertipRms7To10Mm": 1.5834675385335344,
+            "fingertipRms4To7Mm": 1.331391310097607,
+            "fingertipRms10To25Mm": 1.0389917335805843,
+            "steps": 8918,
+            "cases": [
+              {
+                "clip": "001",
+                "outcome": "completed",
+                "meanPositionMm": 4.510782241821289,
+                "meanAxisDeg": 2.706878900527954,
+                "maxPositionMm": 12.510477066040039,
+                "maxAxisDeg": 13.87977123260498,
+                "jointVelocityRms7To10RadS": 0.6225185455596887,
+                "fingertipRms7To10Mm": 1.506327734069572,
+                "fingertipRms4To7Mm": 1.3478329601708021,
+                "fingertipRms10To25Mm": 1.076373633232489,
+                "steps": 970
+              },
+              {
+                "clip": "002",
+                "outcome": "completed",
+                "meanPositionMm": 5.035877704620361,
+                "meanAxisDeg": 3.152480363845825,
+                "maxPositionMm": 13.760274887084961,
+                "maxAxisDeg": 14.527608871459961,
+                "jointVelocityRms7To10RadS": 0.6504449516631782,
+                "fingertipRms7To10Mm": 1.53412864831776,
+                "fingertipRms4To7Mm": 1.2981135544426752,
+                "fingertipRms10To25Mm": 0.9700941474199216,
+                "steps": 767
+              },
+              {
+                "clip": "003",
+                "outcome": "completed",
+                "meanPositionMm": 3.8936378955841064,
+                "meanAxisDeg": 2.694072723388672,
+                "maxPositionMm": 14.033190727233887,
+                "maxAxisDeg": 13.594473838806152,
+                "jointVelocityRms7To10RadS": 0.5919546456620722,
+                "fingertipRms7To10Mm": 1.4098613280511607,
+                "fingertipRms4To7Mm": 1.0402859141078076,
+                "fingertipRms10To25Mm": 0.903797834001574,
+                "steps": 1054
+              },
+              {
+                "clip": "004",
+                "outcome": "completed",
+                "meanPositionMm": 3.8523337841033936,
+                "meanAxisDeg": 2.2633674144744873,
+                "maxPositionMm": 10.268190383911133,
+                "maxAxisDeg": 15.827007293701172,
+                "jointVelocityRms7To10RadS": 0.5467862994036188,
+                "fingertipRms7To10Mm": 1.31714232818028,
+                "fingertipRms4To7Mm": 1.0870683818063938,
+                "fingertipRms10To25Mm": 1.1520634184771184,
+                "steps": 1192
+              },
+              {
+                "clip": "005",
+                "outcome": "completed",
+                "meanPositionMm": 4.566492557525635,
+                "meanAxisDeg": 2.9850282669067383,
+                "maxPositionMm": 14.883273124694824,
+                "maxAxisDeg": 16.034358978271484,
+                "jointVelocityRms7To10RadS": 0.7002409874394238,
+                "fingertipRms7To10Mm": 1.7211465664771441,
+                "fingertipRms4To7Mm": 1.2930294474122603,
+                "fingertipRms10To25Mm": 1.025437238256508,
+                "steps": 960
+              },
+              {
+                "clip": "006",
+                "outcome": "completed",
+                "meanPositionMm": 5.339925289154053,
+                "meanAxisDeg": 2.7479963302612305,
+                "maxPositionMm": 11.731334686279297,
+                "maxAxisDeg": 16.304304122924805,
+                "jointVelocityRms7To10RadS": 0.6142882632669981,
+                "fingertipRms7To10Mm": 1.5593022620500427,
+                "fingertipRms4To7Mm": 1.5695837060143938,
+                "fingertipRms10To25Mm": 1.0234815467652774,
+                "steps": 973
+              },
+              {
+                "clip": "007",
+                "outcome": "completed",
+                "meanPositionMm": 4.778766632080078,
+                "meanAxisDeg": 3.13065505027771,
+                "maxPositionMm": 14.438119888305664,
+                "maxAxisDeg": 22.124378204345703,
+                "jointVelocityRms7To10RadS": 0.5870189121716122,
+                "fingertipRms7To10Mm": 1.544882949913177,
+                "fingertipRms4To7Mm": 1.5538610112192506,
+                "fingertipRms10To25Mm": 1.027731832203099,
+                "steps": 1016
+              },
+              {
+                "clip": "008",
+                "outcome": "completed",
+                "meanPositionMm": 4.617332935333252,
+                "meanAxisDeg": 3.4004430770874023,
+                "maxPositionMm": 19.569923400878906,
+                "maxAxisDeg": 14.795758247375488,
+                "jointVelocityRms7To10RadS": 0.8860641878039845,
+                "fingertipRms7To10Mm": 1.7520570682982337,
+                "fingertipRms4To7Mm": 1.204486566253261,
+                "fingertipRms10To25Mm": 0.916554966431403,
+                "steps": 996
+              },
+              {
+                "clip": "009",
+                "outcome": "completed",
+                "meanPositionMm": 5.612942695617676,
+                "meanAxisDeg": 3.2203147411346436,
+                "maxPositionMm": 14.504870414733887,
+                "maxAxisDeg": 12.491838455200195,
+                "jointVelocityRms7To10RadS": 0.751710667302469,
+                "fingertipRms7To10Mm": 1.8801702736247357,
+                "fingertipRms4To7Mm": 1.5255340737539862,
+                "fingertipRms10To25Mm": 1.189092639640073,
+                "steps": 990
+              }
+            ]
+          }
+        }
+      }
+    },
+    "fiveSwitchProgress": {
+      "criterion": "For the 5 ms comparison, both groups must finish 9/9 and the mean and maximum position and directed shaft errors in each group must be no higher than the published APPO numbers. This is an additional comparison, not a new task termination condition. APPO did not record a separate evaluation timestep.",
+      "protocol": "One 16,000-update training schedule. The EMA at each saved update is used for all cases. Optional secondary checks keep PyTorch CPU compilation enabled, in a separate process per checkpoint and timestep.",
+      "publishedAPPO": {
+        "nominal": {
+          "completed": 9,
+          "planned": 9,
+          "steps": 8918,
+          "meanPositionMm": 5.114964682336315,
+          "meanAxisDeg": 4.325724363434726,
+          "maxPositionMm": 24.7021671384573,
+          "maxAxisDeg": 29.955307491992077
+        },
+        "combined": {
+          "completed": 9,
+          "planned": 9,
+          "steps": 8918,
+          "meanPositionMm": 5.53289748782632,
+          "meanAxisDeg": 4.49255942798965,
+          "maxPositionMm": 25.543134659528732,
+          "maxAxisDeg": 30.59992025529037
+        }
+      },
+      "checkpoints": [
+        {
+          "iteration": 1000,
+          "seconds": 234.48003315925598,
+          "samples": 527872,
+          "checkpointSHA256": "5dded6dc54daf6fddd5cd0d86b8f56c78042a3fff920998cac398507abc8b02a",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 0,
+                "steps": 1469,
+                "meanPositionMm": 8.15004825592041,
+                "maxPositionMm": 38.83973693847656,
+                "meanAxisDeg": 10.95180892944336,
+                "maxAxisDeg": 65.04443359375,
+                "jointVelocityRms7To10RadS": 0.12794862204154447
+              },
+              "combined": {
+                "completed": 0,
+                "steps": 1445,
+                "meanPositionMm": 11.233692169189453,
+                "maxPositionMm": 40.731292724609375,
+                "meanAxisDeg": 10.906757354736328,
+                "maxAxisDeg": 66.82324981689453,
+                "jointVelocityRms7To10RadS": 0.18980409344538124
+              }
+            }
+          }
+        },
+        {
+          "iteration": 2000,
+          "seconds": 261.9718089103699,
+          "samples": 1039872,
+          "checkpointSHA256": "4ef2e7bc9e20edb1be15626f2edcdbd4ff4b1eacb368a41e3f3dd345a09592cc",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 5,
+                "steps": 6772,
+                "meanPositionMm": 8.933652877807617,
+                "maxPositionMm": 55.17939758300781,
+                "meanAxisDeg": 8.3594388961792,
+                "maxAxisDeg": 64.81060028076172,
+                "jointVelocityRms7To10RadS": 1.0365392388297126
+              },
+              "combined": {
+                "completed": 6,
+                "steps": 7284,
+                "meanPositionMm": 9.69210147857666,
+                "maxPositionMm": 37.74129104614258,
+                "meanAxisDeg": 8.205791473388672,
+                "maxAxisDeg": 66.37816619873047,
+                "jointVelocityRms7To10RadS": 1.075100673885831
+              }
+            }
+          }
+        },
+        {
+          "iteration": 3000,
+          "seconds": 289.6422634124756,
+          "samples": 1551872,
+          "checkpointSHA256": "11655e5c02b83ea3b7a4a1063112d470307449f768d5d58c24ff368a8c660039",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 6,
+                "steps": 7078,
+                "meanPositionMm": 7.192637920379639,
+                "maxPositionMm": 27.324214935302734,
+                "meanAxisDeg": 6.332279682159424,
+                "maxAxisDeg": 65.91889190673828,
+                "jointVelocityRms7To10RadS": 0.657957401942813
+              },
+              "combined": {
+                "completed": 6,
+                "steps": 7545,
+                "meanPositionMm": 7.795357704162598,
+                "maxPositionMm": 51.34141540527344,
+                "meanAxisDeg": 6.920062065124512,
+                "maxAxisDeg": 62.37002182006836,
+                "jointVelocityRms7To10RadS": 0.6779576214733491
+              }
+            }
+          }
+        },
+        {
+          "iteration": 4000,
+          "seconds": 318.5591003894806,
+          "samples": 2063872,
+          "checkpointSHA256": "6f63e9c95b75dcaf78f4bda20a392714f36b2a9697b4d825f915a224cf497c91",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 7,
+                "steps": 8008,
+                "meanPositionMm": 6.989932537078857,
+                "maxPositionMm": 30.029312133789062,
+                "meanAxisDeg": 6.084726810455322,
+                "maxAxisDeg": 63.457828521728516,
+                "jointVelocityRms7To10RadS": 0.5731454137533037
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 7.554990768432617,
+                "maxPositionMm": 31.605247497558594,
+                "meanAxisDeg": 5.820829391479492,
+                "maxAxisDeg": 45.16361999511719,
+                "jointVelocityRms7To10RadS": 0.7567958173670991
+              }
+            }
+          }
+        },
+        {
+          "iteration": 5000,
+          "seconds": 346.4659912586212,
+          "samples": 2575872,
+          "checkpointSHA256": "bc8d5a5576c26bc5b05a9b3a4084f27143f7bd6742b088232412ad1a5f1b69dc",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 6.40077018737793,
+                "maxPositionMm": 27.826824188232422,
+                "meanAxisDeg": 5.01690149307251,
+                "maxAxisDeg": 31.106000900268555,
+                "jointVelocityRms7To10RadS": 0.6835037842275155
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 6.498199462890625,
+                "maxPositionMm": 26.168254852294922,
+                "meanAxisDeg": 5.1002278327941895,
+                "maxAxisDeg": 59.022987365722656,
+                "jointVelocityRms7To10RadS": 0.7035332848975464
+              }
+            }
+          }
+        },
+        {
+          "iteration": 6000,
+          "seconds": 373.5736072063446,
+          "samples": 3087872,
+          "checkpointSHA256": "b2c76e98fa403fcd06b0338d3935b12bbdff5e352d3c87fb0bea7c0f84b613ce",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 6.037266731262207,
+                "maxPositionMm": 19.678884506225586,
+                "meanAxisDeg": 4.260977745056152,
+                "maxAxisDeg": 30.44886589050293,
+                "jointVelocityRms7To10RadS": 0.5316491874270404
+              },
+              "combined": {
+                "completed": 8,
+                "steps": 8356,
+                "meanPositionMm": 6.3030853271484375,
+                "maxPositionMm": 30.05940055847168,
+                "meanAxisDeg": 4.25662899017334,
+                "maxAxisDeg": 60.185386657714844,
+                "jointVelocityRms7To10RadS": 0.49559156741074745
+              }
+            }
+          }
+        },
+        {
+          "iteration": 7000,
+          "seconds": 401.1388564109802,
+          "samples": 3599872,
+          "checkpointSHA256": "3457326455367cd372e3a929761c77d613b3ab7cd67c96c66334c2ed05e93980",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 8,
+                "steps": 8357,
+                "meanPositionMm": 5.557438850402832,
+                "maxPositionMm": 32.85013198852539,
+                "meanAxisDeg": 4.190024375915527,
+                "maxAxisDeg": 61.925071716308594,
+                "jointVelocityRms7To10RadS": 0.5073929618144649
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.800530910491943,
+                "maxPositionMm": 24.476360321044922,
+                "meanAxisDeg": 3.9953482151031494,
+                "maxAxisDeg": 25.031509399414062,
+                "jointVelocityRms7To10RadS": 0.5256654963765636
+              }
+            }
+          }
+        },
+        {
+          "iteration": 8000,
+          "seconds": 428.8617351055145,
+          "samples": 4111872,
+          "checkpointSHA256": "bd23248996c0f152dfe528ab3c4800c983113e64d5f5ca2052faa5e0fec3ea6e",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.344367504119873,
+                "maxPositionMm": 17.103519439697266,
+                "meanAxisDeg": 3.780667543411255,
+                "maxAxisDeg": 26.46100616455078,
+                "jointVelocityRms7To10RadS": 0.5141992000506631
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.743951320648193,
+                "maxPositionMm": 15.929059982299805,
+                "meanAxisDeg": 3.8349528312683105,
+                "maxAxisDeg": 26.741474151611328,
+                "jointVelocityRms7To10RadS": 0.5220316483118722
+              }
+            }
+          }
+        },
+        {
+          "iteration": 9000,
+          "seconds": 456.568341255188,
+          "samples": 4623872,
+          "checkpointSHA256": "9a16d03916f41e9f192b97b3ed47f5d366cb1f049a4c5d758f5573240a405eea",
+          "completedBoth5ms": false,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.23327112197876,
+                "maxPositionMm": 18.86554527282715,
+                "meanAxisDeg": 3.7505640983581543,
+                "maxAxisDeg": 29.517784118652344,
+                "jointVelocityRms7To10RadS": 0.5045814772911201
+              },
+              "combined": {
+                "completed": 8,
+                "steps": 8356,
+                "meanPositionMm": 5.6715288162231445,
+                "maxPositionMm": 31.877037048339844,
+                "meanAxisDeg": 3.8931753635406494,
+                "maxAxisDeg": 60.442466735839844,
+                "jointVelocityRms7To10RadS": 0.5008900352024375
+              }
+            }
+          }
+        },
+        {
+          "iteration": 10000,
+          "seconds": 484.16893768310547,
+          "samples": 5135872,
+          "checkpointSHA256": "4d33f3536b7511dd8c3592bff05eddc9a73e3b6598f01082f585822f063660a1",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.357038974761963,
+                "maxPositionMm": 17.74315643310547,
+                "meanAxisDeg": 3.7127881050109863,
+                "maxAxisDeg": 24.877695083618164,
+                "jointVelocityRms7To10RadS": 0.5642200533950643
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.62430477142334,
+                "maxPositionMm": 24.931108474731445,
+                "meanAxisDeg": 3.8156235218048096,
+                "maxAxisDeg": 39.4246826171875,
+                "jointVelocityRms7To10RadS": 0.5758256074677537
+              }
+            }
+          }
+        },
+        {
+          "iteration": 11000,
+          "seconds": 511.5079369544983,
+          "samples": 5647872,
+          "checkpointSHA256": "761b6fa99762f8670dca9f160e653323ccb7b13b9cecaf90496da32b188fc1f1",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": true,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.436148166656494,
+                "maxPositionMm": 18.181922912597656,
+                "meanAxisDeg": 3.4180545806884766,
+                "maxAxisDeg": 26.42365837097168,
+                "jointVelocityRms7To10RadS": 0.5770534143668453,
+                "fingertipRms7To10Mm": 1.484412473384123
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.985701084136963,
+                "maxPositionMm": 19.423477172851562,
+                "meanAxisDeg": 3.4024641513824463,
+                "maxAxisDeg": 28.099525451660156,
+                "jointVelocityRms7To10RadS": 0.5566666939432361,
+                "fingertipRms7To10Mm": 1.4274314564826651
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.503143310546875,
+                "maxPositionMm": 18.21647834777832,
+                "meanAxisDeg": 3.2848761081695557,
+                "maxAxisDeg": 37.550025939941406,
+                "jointVelocityRms7To10RadS": 0.6601431633902551,
+                "fingertipRms7To10Mm": 1.5498984656947816
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.882593631744385,
+                "maxPositionMm": 21.298179626464844,
+                "meanAxisDeg": 3.27768874168396,
+                "maxAxisDeg": 32.939720153808594,
+                "jointVelocityRms7To10RadS": 0.6750272301122361,
+                "fingertipRms7To10Mm": 1.617480003714398
+              }
+            }
+          },
+          "cpuCompilationEnabled": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.475751353399467,
+                "maxPositionMm": 16.49170182645321,
+                "meanAxisDeg": 3.3768054206005402,
+                "maxAxisDeg": 25.806939165618765
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.848589872422531,
+                "maxPositionMm": 18.187008798122406,
+                "meanAxisDeg": 3.405328630002761,
+                "maxAxisDeg": 26.87768401613957
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.209186084564767,
+                "maxPositionMm": 18.03775317966938,
+                "meanAxisDeg": 3.2534181203389276,
+                "maxAxisDeg": 26.781438112997627
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.805646515476566,
+                "maxPositionMm": 17.9795790463686,
+                "meanAxisDeg": 3.3310271724764338,
+                "maxAxisDeg": 31.781799113796453
+              }
+            }
+          }
+        },
+        {
+          "iteration": 12000,
+          "seconds": 539.2668929100037,
+          "samples": 6159872,
+          "checkpointSHA256": "b3ae5d84572bbf87c2ddf8cd76ef481f88198410568977a65d28aec5301775dc",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.694243907928467,
+                "maxPositionMm": 18.174909591674805,
+                "meanAxisDeg": 3.084867477416992,
+                "maxAxisDeg": 29.35010528564453,
+                "jointVelocityRms7To10RadS": 0.4739606577203909,
+                "fingertipRms7To10Mm": 1.2303209952193992
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.99997091293335,
+                "maxPositionMm": 31.040706634521484,
+                "meanAxisDeg": 3.2354490756988525,
+                "maxAxisDeg": 40.84400939941406,
+                "jointVelocityRms7To10RadS": 0.4928314545366234,
+                "fingertipRms7To10Mm": 1.275617531251343
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.347890377044678,
+                "maxPositionMm": 19.065567016601562,
+                "meanAxisDeg": 2.9846508502960205,
+                "maxAxisDeg": 21.5356388092041,
+                "jointVelocityRms7To10RadS": 0.5827385094216562,
+                "fingertipRms7To10Mm": 1.4091525006748264
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.755444526672363,
+                "maxPositionMm": 16.522001266479492,
+                "meanAxisDeg": 3.101280927658081,
+                "maxAxisDeg": 28.479848861694336,
+                "jointVelocityRms7To10RadS": 0.5686784530364232,
+                "fingertipRms7To10Mm": 1.363895391133204
+              }
+            }
+          }
+        },
+        {
+          "iteration": 13000,
+          "seconds": 566.3107643127441,
+          "samples": 6671872,
+          "checkpointSHA256": "2e8ea493ec6f21eaa098dba95516745c9f941154194130b3af5a94aa06814b06",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": true,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.611824989318848,
+                "maxPositionMm": 17.85999298095703,
+                "meanAxisDeg": 3.1105995178222656,
+                "maxAxisDeg": 29.64038848876953,
+                "jointVelocityRms7To10RadS": 0.5068833971852444,
+                "fingertipRms7To10Mm": 1.3322569900436714
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.0026445388793945,
+                "maxPositionMm": 16.74740219116211,
+                "meanAxisDeg": 3.112276554107666,
+                "maxAxisDeg": 28.438138961791992,
+                "jointVelocityRms7To10RadS": 0.5023772715410252,
+                "fingertipRms7To10Mm": 1.3239049852431342
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.509655475616455,
+                "maxPositionMm": 21.79317283630371,
+                "meanAxisDeg": 3.0261669158935547,
+                "maxAxisDeg": 27.493938446044922,
+                "jointVelocityRms7To10RadS": 0.6338139765859732,
+                "fingertipRms7To10Mm": 1.5473317527342043
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.061347007751465,
+                "maxPositionMm": 31.699708938598633,
+                "meanAxisDeg": 3.151522397994995,
+                "maxAxisDeg": 41.00410461425781,
+                "jointVelocityRms7To10RadS": 0.646937915278194,
+                "fingertipRms7To10Mm": 1.5846422340512523
+              }
+            }
+          }
+        },
+        {
+          "iteration": 14000,
+          "seconds": 594.1413733959198,
+          "samples": 7183872,
+          "checkpointSHA256": "83ff3473bdd36421256d3ea0b217dbb0176ffd67332f4c9ae5a5dd38ce096aca",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": true,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.937049388885498,
+                "maxPositionMm": 18.494470596313477,
+                "meanAxisDeg": 3.009183406829834,
+                "maxAxisDeg": 23.375587463378906,
+                "jointVelocityRms7To10RadS": 0.5276536566328227,
+                "fingertipRms7To10Mm": 1.3730997364468582
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.364809036254883,
+                "maxPositionMm": 19.77820587158203,
+                "meanAxisDeg": 3.096902847290039,
+                "maxAxisDeg": 27.12662124633789,
+                "jointVelocityRms7To10RadS": 0.523220761351423,
+                "fingertipRms7To10Mm": 1.3593614549038895
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.656299114227295,
+                "maxPositionMm": 18.171321868896484,
+                "meanAxisDeg": 2.9412848949432373,
+                "maxAxisDeg": 20.485958099365234,
+                "jointVelocityRms7To10RadS": 0.656773689111649,
+                "fingertipRms7To10Mm": 1.6169423553907658
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.918003559112549,
+                "maxPositionMm": 20.176694869995117,
+                "meanAxisDeg": 2.9240753650665283,
+                "maxAxisDeg": 25.95841407775879,
+                "jointVelocityRms7To10RadS": 0.6550537617684239,
+                "fingertipRms7To10Mm": 1.578502291100189
+              }
+            }
+          },
+          "cpuCompilationEnabled": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.041265871344757,
+                "maxPositionMm": 18.945150077342987,
+                "meanAxisDeg": 3.110716064963858,
+                "maxAxisDeg": 25.131631532190436
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.386806739409536,
+                "maxPositionMm": 18.5528714209795,
+                "meanAxisDeg": 3.0761629874244605,
+                "maxAxisDeg": 24.264836130286213
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.716195209561138,
+                "maxPositionMm": 18.658563494682312,
+                "meanAxisDeg": 2.9670599929809396,
+                "maxAxisDeg": 25.39344975854995
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 5.070883468021374,
+                "maxPositionMm": 20.06070502102375,
+                "meanAxisDeg": 2.933634169854285,
+                "maxAxisDeg": 25.866995311443397
+              }
+            }
+          }
+        },
+        {
+          "iteration": 15000,
+          "seconds": 621.9679775238037,
+          "samples": 7695872,
+          "checkpointSHA256": "d49a67862c683fb089e2bc48a2983aa40c961d6177c6ec6dc46a906a33b79ed7",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": true,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.70067834854126,
+                "maxPositionMm": 19.448030471801758,
+                "meanAxisDeg": 2.9698429107666016,
+                "maxAxisDeg": 24.280147552490234,
+                "jointVelocityRms7To10RadS": 0.5637860924365385
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.893836498260498,
+                "maxPositionMm": 21.053653717041016,
+                "meanAxisDeg": 3.0154459476470947,
+                "maxAxisDeg": 21.184249877929688,
+                "jointVelocityRms7To10RadS": 0.5365061563890565
+              }
+            }
+          }
+        },
+        {
+          "iteration": 16000,
+          "seconds": 648.417886018753,
+          "samples": 8207872,
+          "checkpointSHA256": "95b569efbd4bf2b308693f4acc3011afa5b04d2705bf0ea2d4ff45a64b67f83b",
+          "completedBoth5ms": true,
+          "meetsComparison5ms": false,
+          "groups": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.292497634887695,
+                "maxPositionMm": 38.32804489135742,
+                "meanAxisDeg": 2.9987285137176514,
+                "maxAxisDeg": 59.612491607666016,
+                "jointVelocityRms7To10RadS": 0.5470761763262002,
+                "fingertipRms7To10Mm": 1.3994557169087753
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.784814357757568,
+                "maxPositionMm": 22.31543731689453,
+                "meanAxisDeg": 3.016037940979004,
+                "maxAxisDeg": 22.36762237548828,
+                "jointVelocityRms7To10RadS": 0.5450231125057496,
+                "fingertipRms7To10Mm": 1.3963376528778877
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.209705352783203,
+                "maxPositionMm": 19.951683044433594,
+                "meanAxisDeg": 2.9519567489624023,
+                "maxAxisDeg": 22.384979248046875,
+                "jointVelocityRms7To10RadS": 0.6901189432177371,
+                "fingertipRms7To10Mm": 1.632050883061518
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.656238555908203,
+                "maxPositionMm": 19.569923400878906,
+                "meanAxisDeg": 2.90157413482666,
+                "maxAxisDeg": 22.124378204345703,
+                "jointVelocityRms7To10RadS": 0.6659883065916584,
+                "fingertipRms7To10Mm": 1.5834675385335344
+              }
+            }
+          },
+          "cpuCompilationEnabled": {
+            "5ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.3128970106132645,
+                "maxPositionMm": 22.823918610811234,
+                "meanAxisDeg": 3.013127663726449,
+                "maxAxisDeg": 20.970939837007126
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.826333078533545,
+                "maxPositionMm": 18.192322924733162,
+                "meanAxisDeg": 3.0197946637576996,
+                "maxAxisDeg": 21.981930777574075
+              }
+            },
+            "10ms": {
+              "nominal": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.325992150139343,
+                "maxPositionMm": 36.28932312130928,
+                "meanAxisDeg": 2.9452872994380033,
+                "maxAxisDeg": 53.91250336432445
+              },
+              "combined": {
+                "completed": 9,
+                "steps": 8918,
+                "meanPositionMm": 4.534039840285905,
+                "maxPositionMm": 19.47282999753952,
+                "meanAxisDeg": 2.9381168996618556,
+                "maxAxisDeg": 21.334447627277083
+              }
+            }
+          }
+        }
+      ]
+    },
+    "trajectorySet": "03_continuous_multi_axis",
+    "manifestSHA256": "481d49d0cfc2a04e9d2d784cb56c0e32f0cec4602cbc2bcb3716b3d587a07a58",
+    "spectrum": "Per clip and joint, remove the time mean, Hann window with energy correction, one-sided FFT, sum power over [7,10) Hz then weight by steps and average over joints before taking the square root. For five fingertips, sum xyz power before averaging over fingers. The last band includes 25 Hz."
+  },
+  "cube": {
+    "runs": [
+      {
+        "envs": 512,
+        "seed": 42,
+        "samples": 9231872,
+        "iterations": 18000,
+        "seconds": 763.042,
+        "peakMiB": 3541.0,
+        "checkpointSHA256": "f6df7c987c983a0e3c1a14829bdc1866753bd8bb1880b07a308f4f2571d5cce4",
+        "wmWindow": 4,
+        "horizon": 20,
+        "summary": {
+          "common": {
+            "completed": 100,
+            "planned": 100,
+            "meanSeconds": 1.4328
+          },
+          "holdout": {
+            "completed": 100,
+            "planned": 100,
+            "meanSeconds": 1.4638
+          },
+          "all": {
+            "completed": 200,
+            "planned": 200,
+            "meanSeconds": 1.4483
+          }
+        },
+        "emaIterations": [
+          14000,
+          16000,
+          18000
+        ],
+        "singleEmaCommon": [
+          {
+            "iteration": 2000,
+            "seconds": 358.8762240409851,
+            "completed": 4,
+            "timeout": 83,
+            "dropped": 13,
+            "meanSuccessSeconds": 2.535
+          },
+          {
+            "iteration": 4000,
+            "seconds": 409.70904636383057,
+            "completed": 72,
+            "timeout": 17,
+            "dropped": 11,
+            "meanSuccessSeconds": 3.9250000000000003
+          },
+          {
+            "iteration": 6000,
+            "seconds": 459.72547125816345,
+            "completed": 98,
+            "timeout": 2,
+            "dropped": 0,
+            "meanSuccessSeconds": 2.5618367346938777
+          },
+          {
+            "iteration": 8000,
+            "seconds": 509.84563660621643,
+            "completed": 100,
+            "timeout": 0,
+            "dropped": 0,
+            "meanSuccessSeconds": 1.691
+          },
+          {
+            "iteration": 10000,
+            "seconds": 559.9118254184723,
+            "completed": 100,
+            "timeout": 0,
+            "dropped": 0,
+            "meanSuccessSeconds": 1.5756000000000001
+          },
+          {
+            "iteration": 12000,
+            "seconds": 609.9482836723328,
+            "completed": 99,
+            "timeout": 0,
+            "dropped": 1,
+            "meanSuccessSeconds": 1.5466666666666666
+          },
+          {
+            "iteration": 14000,
+            "seconds": 660.084062576294,
+            "completed": 100,
+            "timeout": 0,
+            "dropped": 0,
+            "meanSuccessSeconds": 1.5244
+          },
+          {
+            "iteration": 16000,
+            "seconds": 711.6259360313416,
+            "completed": 99,
+            "timeout": 0,
+            "dropped": 1,
+            "meanSuccessSeconds": 1.4725252525252526
+          },
+          {
+            "iteration": 18000,
+            "seconds": 763.0423414707184,
+            "completed": 100,
+            "timeout": 0,
+            "dropped": 0,
+            "meanSuccessSeconds": 1.4982
+          }
+        ],
+        "peakLoggedValueLoss": {
+          "iteration": 100,
+          "valueLoss": 446.2737731933594,
+          "policyLoss": -6.051534175872803,
+          "gradientNormBeforeClipping": 23.794708251953125
+        }
+      },
+      {
+        "envs": 512,
+        "seed": 42,
+        "samples": 9231872,
+        "iterations": 18000,
+        "seconds": 770.7808749675751,
+        "peakMiB": 3543,
+        "checkpointSHA256": "4ed5cd43af40529a11451c2e82d6c036e32157d5ee6e9b0e32ad106fa1e83e53",
+        "lastStep": 18000,
+        "nonfiniteActor": 0.0,
+        "steadyStepsPerSecond": 20087.655023639927,
+        "UTD": 1.0,
+        "wmWindow": 4,
+        "horizon": 20,
+        "first100Seconds": 308.9141035079956,
+        "summary": {
+          "common": {
+            "completed": 98,
+            "planned": 100,
+            "meanSeconds": 1.9148979591836734
+          },
+          "holdout": {
+            "completed": 97,
+            "planned": 100,
+            "meanSeconds": 1.9455670103092784
+          },
+          "all": {
+            "completed": 195,
+            "planned": 200,
+            "meanSeconds": 1.930153846153846
+          }
+        },
+        "emaIterations": [
+          14000,
+          16000,
+          18000
+        ],
+        "singleEmaCommon": [
+          {
+            "iteration": 2000,
+            "seconds": 363.42049288749695,
+            "completed": 51,
+            "timeout": 44,
+            "dropped": 5,
+            "meanSuccessSeconds": 4.83764705882353
+          },
+          {
+            "iteration": 4000,
+            "seconds": 414.2902386188507,
+            "completed": 78,
+            "timeout": 17,
+            "dropped": 5,
+            "meanSuccessSeconds": 3.9574358974358974
+          },
+          {
+            "iteration": 6000,
+            "seconds": 465.1630129814148,
+            "completed": 0,
+            "timeout": 100,
+            "dropped": 0,
+            "meanSuccessSeconds": null
+          },
+          {
+            "iteration": 8000,
+            "seconds": 516.4916160106659,
+            "completed": 0,
+            "timeout": 100,
+            "dropped": 0,
+            "meanSuccessSeconds": null
+          },
+          {
+            "iteration": 10000,
+            "seconds": 568.9773433208466,
+            "completed": 92,
+            "timeout": 1,
+            "dropped": 7,
+            "meanSuccessSeconds": 3.356956521739131
+          },
+          {
+            "iteration": 12000,
+            "seconds": 619.40571641922,
+            "completed": 99,
+            "timeout": 0,
+            "dropped": 1,
+            "meanSuccessSeconds": 2.237979797979798
+          },
+          {
+            "iteration": 14000,
+            "seconds": 670.1054437160492,
+            "completed": 100,
+            "timeout": 0,
+            "dropped": 0,
+            "meanSuccessSeconds": 2.023
+          },
+          {
+            "iteration": 16000,
+            "seconds": 720.3085730075836,
+            "completed": 100,
+            "timeout": 0,
+            "dropped": 0,
+            "meanSuccessSeconds": 1.8116
+          },
+          {
+            "iteration": 18000,
+            "seconds": 770.7808749675751,
+            "completed": 99,
+            "timeout": 0,
+            "dropped": 1,
+            "meanSuccessSeconds": 1.8444444444444446
+          }
+        ],
+        "peakLoggedValueLoss": {
+          "iteration": 4500,
+          "valueLoss": 1058005.875,
+          "policyLoss": -12678.11328125,
+          "gradientNormBeforeClipping": 13316.8173828125
+        }
+      }
+    ],
+    "firstFiveSwitchRun": {
+      "envs": 512,
+      "seed": 42,
+      "samples": 9231872,
+      "iterations": 18000,
+      "seconds": 773.6823501586914,
+      "peakMiB": 3523,
+      "checkpointSHA256": "16930dd7671305554d7137ff40bf7513f6fc8b0104259392704612a1c38cf777",
+      "lastStep": 18000,
+      "nonfiniteActor": 0.0,
+      "steadyStepsPerSecond": 19799.536496445933,
+      "UTD": 1.0,
+      "wmWindow": 4,
+      "horizon": 20,
+      "first100Seconds": 305.25467133522034,
+      "summary": {
+        "common": {
+          "completed": 95,
+          "planned": 100,
+          "meanSeconds": 3.0345263157894737
+        },
+        "holdout": {
+          "completed": 97,
+          "planned": 100,
+          "meanSeconds": 3.44639175257732
+        },
+        "all": {
+          "completed": 192,
+          "planned": 200,
+          "meanSeconds": 3.2426041666666667
+        }
+      },
+      "emaIterations": [
+        14000,
+        16000,
+        18000
+      ],
+      "singleEmaCommon": [
+        {
+          "iteration": 2000,
+          "seconds": 360.9749336242676,
+          "completed": 2,
+          "timeout": 93,
+          "dropped": 5,
+          "meanSuccessSeconds": 4.86
+        },
+        {
+          "iteration": 4000,
+          "seconds": 412.9876229763031,
+          "completed": 66,
+          "timeout": 19,
+          "dropped": 15,
+          "meanSuccessSeconds": 5.258181818181819
+        },
+        {
+          "iteration": 6000,
+          "seconds": 464.7505145072937,
+          "completed": 92,
+          "timeout": 5,
+          "dropped": 3,
+          "meanSuccessSeconds": 3.1939130434782608
+        },
+        {
+          "iteration": 8000,
+          "seconds": 515.9193480014801,
+          "completed": 99,
+          "timeout": 0,
+          "dropped": 1,
+          "meanSuccessSeconds": 2.380606060606061
+        },
+        {
+          "iteration": 10000,
+          "seconds": 567.6521611213684,
+          "completed": 100,
+          "timeout": 0,
+          "dropped": 0,
+          "meanSuccessSeconds": 2.0894
+        },
+        {
+          "iteration": 12000,
+          "seconds": 619.0547065734863,
+          "completed": 99,
+          "timeout": 0,
+          "dropped": 1,
+          "meanSuccessSeconds": 2.2975757575757574
+        },
+        {
+          "iteration": 14000,
+          "seconds": 670.8377964496613,
+          "completed": 100,
+          "timeout": 0,
+          "dropped": 0,
+          "meanSuccessSeconds": 2.2846
+        },
+        {
+          "iteration": 16000,
+          "seconds": 722.4400424957275,
+          "completed": 100,
+          "timeout": 0,
+          "dropped": 0,
+          "meanSuccessSeconds": 1.9866
+        },
+        {
+          "iteration": 18000,
+          "seconds": 773.6823501586914,
+          "completed": 9,
+          "timeout": 88,
+          "dropped": 3,
+          "meanSuccessSeconds": 5.417777777777778
+        }
+      ],
+      "peakLoggedValueLoss": {
+        "iteration": 16600,
+        "valueLoss": 48687020.0,
+        "policyLoss": -22986.02734375,
+        "gradientNormBeforeClipping": 79851.578125
+      }
+    },
+    "pairedFiveSwitchRun": {
+      "envs": 512,
+      "seed": 42,
+      "samples": 9231872,
+      "iterations": 18000,
+      "seconds": 542.1089696884155,
+      "peakMiB": 3463,
+      "checkpointSHA256": "d1d56a645792bac86a25977c9ac0ac9bafa0b7b48e681779896b98ebb1db38da",
+      "lastStep": 18000,
+      "nonfiniteActor": 0.0,
+      "steadyStepsPerSecond": 20169.26657463488,
+      "UTD": 1.0,
+      "wmWindow": 4,
+      "horizon": 20,
+      "first100Seconds": 86.30187463760376,
+      "summary": {
+        "common": {
+          "completed": 100,
+          "planned": 100,
+          "meanSeconds": 1.6163999999999998
+        },
+        "holdout": {
+          "completed": 98,
+          "planned": 100,
+          "meanSeconds": 1.5875510204081633
+        },
+        "all": {
+          "completed": 198,
+          "planned": 200,
+          "meanSeconds": 1.6021212121212123
+        }
+      },
+      "emaIterations": [
+        14000,
+        16000,
+        18000
+      ],
+      "singleEmaCommon": [
+        {
+          "iteration": 2000,
+          "seconds": 137.55701351165771,
+          "completed": 83,
+          "timeout": 15,
+          "dropped": 2,
+          "meanSuccessSeconds": 5.2050602409638556
+        },
+        {
+          "iteration": 4000,
+          "seconds": 188.1208415031433,
+          "completed": 97,
+          "timeout": 0,
+          "dropped": 3,
+          "meanSuccessSeconds": 2.7991752577319584
+        },
+        {
+          "iteration": 6000,
+          "seconds": 238.7599687576294,
+          "completed": 100,
+          "timeout": 0,
+          "dropped": 0,
+          "meanSuccessSeconds": 2.2028
+        },
+        {
+          "iteration": 8000,
+          "seconds": 289.3915853500366,
+          "completed": 98,
+          "timeout": 0,
+          "dropped": 2,
+          "meanSuccessSeconds": 1.7869387755102042
+        },
+        {
+          "iteration": 10000,
+          "seconds": 339.69471526145935,
+          "completed": 97,
+          "timeout": 0,
+          "dropped": 3,
+          "meanSuccessSeconds": 1.7828865979381445
+        },
+        {
+          "iteration": 12000,
+          "seconds": 390.46698904037476,
+          "completed": 100,
+          "timeout": 0,
+          "dropped": 0,
+          "meanSuccessSeconds": 1.6463999999999999
+        },
+        {
+          "iteration": 14000,
+          "seconds": 441.18210220336914,
+          "completed": 99,
+          "timeout": 0,
+          "dropped": 1,
+          "meanSuccessSeconds": 1.5474747474747474
+        },
+        {
+          "iteration": 16000,
+          "seconds": 491.672239780426,
+          "completed": 99,
+          "timeout": 0,
+          "dropped": 1,
+          "meanSuccessSeconds": 1.6088888888888888
+        },
+        {
+          "iteration": 18000,
+          "seconds": 542.1089696884155,
+          "completed": 100,
+          "timeout": 0,
+          "dropped": 0,
+          "meanSuccessSeconds": 1.5452000000000001
+        }
+      ],
+      "peakLoggedValueLoss": {
+        "iteration": 200,
+        "valueLoss": 453.31622314453125,
+        "policyLoss": -10.216629028320312,
+        "gradientNormBeforeClipping": 92.7818374633789
+      }
+    },
+    "pairOrder": [
+      "three switches",
+      "five switches"
+    ],
+    "pairTiming": "one server, sequential processes, shared compiler cache",
+    "caseHashes": {
+      "common": "4e15c5263fde729f35bdb4343753858c2c909e5077a4224de304f170b6d4bd63",
+      "holdout": "9c9fb10669e090b4bc0af7eca5e610be474272a2730e4daedcf583f63bd65eba"
+    },
+    "protocol": "Wuji fixed cases"
+  },
+  "compileCheck": {
+    "iterations": [
+      200,
+      800
+    ],
+    "method": "in-process log deltas, 800 iterations per independent process, five switches then three switches then global compile per task, shared compiler cache",
+    "runs": {
+      "penHead": {
+        "stepsPerSecond": 18511.077794269546,
+        "iterationsPerSecond": 36.15444881693271,
+        "flags": {
+          "compile": false,
+          "compile_wm": false,
+          "compile_wm_norms": true,
+          "compile_actor_kernel": true,
+          "compile_wm_kernel": true,
+          "cuda_graph_wm_loss": true,
+          "cuda_graph_actor_loss": true,
+          "cuda_graph_critic_step": true,
+          "compile_value_heads": true,
+          "compile_policy_observation": true
+        }
+      },
+      "penBase": {
+        "stepsPerSecond": 19274.29445784497,
+        "iterationsPerSecond": 37.64510636297846,
+        "flags": {
+          "compile": false,
+          "compile_wm": false,
+          "compile_wm_norms": true,
+          "compile_actor_kernel": true,
+          "compile_wm_kernel": true,
+          "cuda_graph_wm_loss": true,
+          "cuda_graph_actor_loss": true,
+          "cuda_graph_critic_step": true,
+          "compile_value_heads": false,
+          "compile_policy_observation": false
+        }
+      },
+      "penFull": {
+        "stepsPerSecond": 2208.1880059928467,
+        "iterationsPerSecond": 4.312867199204779,
+        "flags": {
+          "compile": true,
+          "compile_wm": true,
+          "compile_wm_norms": true,
+          "compile_actor_kernel": false,
+          "compile_wm_kernel": false,
+          "cuda_graph_wm_loss": false,
+          "cuda_graph_actor_loss": false,
+          "cuda_graph_critic_step": true,
+          "compile_value_heads": true,
+          "compile_policy_observation": true
+        }
+      },
+      "cubeHead": {
+        "stepsPerSecond": 18655.32479146055,
+        "iterationsPerSecond": 36.436181233321385,
+        "flags": {
+          "compile": false,
+          "compile_wm": false,
+          "compile_wm_norms": true,
+          "compile_actor_kernel": true,
+          "compile_wm_kernel": true,
+          "cuda_graph_wm_loss": true,
+          "cuda_graph_actor_loss": true,
+          "cuda_graph_critic_step": true,
+          "compile_value_heads": true,
+          "compile_policy_observation": true
+        }
+      },
+      "cubeBase": {
+        "stepsPerSecond": 19045.27066188887,
+        "iterationsPerSecond": 37.1977942615017,
+        "flags": {
+          "compile": false,
+          "compile_wm": false,
+          "compile_wm_norms": true,
+          "compile_actor_kernel": true,
+          "compile_wm_kernel": true,
+          "cuda_graph_wm_loss": true,
+          "cuda_graph_actor_loss": true,
+          "cuda_graph_critic_step": true,
+          "compile_value_heads": false,
+          "compile_policy_observation": false
+        }
+      },
+      "cubeFull": {
+        "stepsPerSecond": 1664.32237460737,
+        "iterationsPerSecond": 3.2506296379050195,
+        "flags": {
+          "compile": true,
+          "compile_wm": true,
+          "compile_wm_norms": true,
+          "compile_actor_kernel": false,
+          "compile_wm_kernel": false,
+          "cuda_graph_wm_loss": false,
+          "cuda_graph_actor_loss": false,
+          "cuda_graph_critic_step": true,
+          "compile_value_heads": true,
+          "compile_policy_observation": true
+        }
+      }
+    }
+  }
+}

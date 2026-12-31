@@ -14,7 +14,7 @@ from motrix_env_core.sim.selection.link import LinkSelector
 from wuji_mxlab.assets.robots.wuji_hand2.wuji_hand2_cfg import JOINT_NAMES, LINK_NAMES
 from wuji_mxlab.tasks.pen_spin.mdp.helpers import world_points_to_wrist_local
 from wuji_mxlab.tasks.pen_spin.pen_spin_env_cfg import pen_evaluation_cfg
-from wuji_mxlab.utils.play_runner import load_actor
+from wuji_mxlab.utils.play_runner import load_actor, pen_action
 
 
 class PenStatistics:
@@ -178,7 +178,7 @@ def evaluate(
     actor = load_actor(checkpoint, task_config, state.obs.policy.shape[-1], env.action_space.shape[0], mode, task)
     with torch.inference_mode():
         for _ in range(steps):
-            action = torch.zeros(num_envs, env.action_space.shape[0]) if actor is None else actor.mean(state.obs.policy)
+            action = pen_action(actor, env, state.obs.policy)
             state = env.step(action)
     return {
         "task": task,
